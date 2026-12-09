@@ -143,9 +143,11 @@ e2e job builds and runs Playwright with artifact upload.
 ## Data pipeline
 
 `data/{data,events,msgs}.json` is updated by an external pipeline that
-runs weekly and opens PRs here with cleaned schedule files. PRs are
-titled `chore(data): weekly schedule update`. The pipeline lives outside
-this repo. See `docs/decisions/0015-scraper-resiliency.md`.
+runs weekly, opens a PR here from the `data/auto-update` branch, waits
+for CI, and squash-merges it (titled `chore(data): weekly schedule
+update`). A failing CI leaves the PR open — and a red `main` blocks data
+updates too. The pipeline lives outside this repo. See
+`docs/decisions/0015-scraper-resiliency.md` and `0019-data-prs-auto-merge.md`.
 
 ## What the merchants page is doing
 
