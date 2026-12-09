@@ -59,7 +59,7 @@
     "@types/react-dom": "latest",
     "@types/uuid": "latest",
     "@vitejs/plugin-react": "latest",
-    "@vitest/coverage-v8": "latest",
+    "@vitest/coverage-v8": "^5.1.2",
     "autoprefixer": "latest",
     "jsdom": "^26.1.0",
     "postcss": "latest",
@@ -67,6 +67,6 @@
     "prettier-plugin-tailwindcss": "latest",
     "tailwindcss": "latest",
     "typescript": "latest",
-    "vitest": "latest"
+    "vitest": "^5.1.2"
   }
 }
