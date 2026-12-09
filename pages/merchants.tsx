@@ -191,7 +191,7 @@ const Merchants: NextPage = (props) => {
       <MerchantConfigModal open={configOpen} onOpenChange={setConfigOpen} />
 
       <div className="bg-background min-h-screen pb-16">
-        <div className="mx-auto w-full max-w-[1800px] px-4 py-6 lg:px-6">
+        <div className="mx-auto w-full max-w-[1800px] px-4 py-6 lg:pl-20 lg:pr-6">
           <div className="bg-card mb-6 flex flex-col gap-2 rounded-lg border border-amber-500/40 p-4 shadow-sm sm:flex-row sm:items-center sm:gap-4">
             <span className="inline-flex items-center self-start rounded-full bg-amber-500/15 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-amber-700 dark:text-amber-300">
               Work in Progress
@@ -308,7 +308,7 @@ const Merchants: NextPage = (props) => {
           />
         </div>
 
-        <div className="mx-auto w-full max-w-[1800px] px-4 lg:px-6">
+        <div className="mx-auto w-full max-w-[1800px] px-4 lg:pl-20 lg:pr-6">
           <div className="mb-3 flex flex-wrap items-center gap-3 text-sm">
             <a
               href="https://saint-bot.webflow.io/"

@@ -554,7 +554,7 @@ const Alarms: NextPage = () => {
       <AlarmConfigModal open={configOpen} onOpenChange={setConfigOpen} />
 
       <div className="bg-background min-h-screen pb-16">
-        <div className="mx-auto w-full max-w-[1800px] px-4 py-6 lg:px-6">
+        <div className="mx-auto w-full max-w-[1800px] px-4 py-6 lg:pl-20 lg:pr-6">
           <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
             <div className="flex items-center gap-2">
               <Button
