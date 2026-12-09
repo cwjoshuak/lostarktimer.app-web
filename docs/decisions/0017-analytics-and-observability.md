@@ -84,7 +84,15 @@ from the action site. Update this table.
 - `enableLogs` removed — would forward every `console.*` call to Sentry,
   also a quota killer.
 - `tunnelRoute: '/monitoring'` enabled in `next.config.js` so ad-blockers
-  (uBlock, Brave Shields) can't drop client error reports.
+  (uBlock, Brave Shields) can't drop client error reports. Since SDK v11
+  the tunnel only exists in Vercel builds: the plugin writes
+  `app/sentry-tunnel/route.js` plus a content-type rewrite at build
+  time, so a plain local `next build` returns 404 on `/monitoring`.
+  That's expected. It only forwards envelopes for our own DSN.
+- No `sendDefaultPii`: removed in v11, whose default `dataCollection`
+  matches what `sendDefaultPii: true` did.
+- Sentry `environment` on Vercel is `production` / `preview` (v11 dropped
+  the `vercel-` prefix).
 - `automaticVercelMonitors` removed (no Vercel cron jobs in this repo).
 - `pages/_error.tsx` is the Pages-Router boundary that forwards
   exceptions via `Sentry.captureUnderscoreErrorException`.
