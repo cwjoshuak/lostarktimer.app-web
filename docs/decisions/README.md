@@ -25,6 +25,7 @@ than re-deriving it.
 16. [Roll spanning-midnight intervals' end forward by a day](0016-spanning-midnight-intervals.md) — `Interval.fromDateTimes` would otherwise return null
 17. [Analytics and observability stack](0017-analytics-and-observability.md) — Cloudflare Insights + Umami + Sentry, all VERCEL_ENV-strict
 18. [Force jsdom's `localStorage` onto `globalThis` in `vitest.setup.ts`](0018-vitest-jsdom-storage-shadow.md) — Node 22+ builtin shadows jsdom's
+19. [Weekly data PRs auto-merge after CI](0019-data-prs-auto-merge.md) — one rolling branch, validated data, merged on green
 
 ## Status conventions
 

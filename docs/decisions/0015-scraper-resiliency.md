@@ -1,6 +1,6 @@
 # 0015: Schedule data is updated by an external pipeline
 
-**Status:** Accepted
+**Status:** Accepted (merge step amended by ADR 0019)
 **Date:** 2026-05-06
 
 ## Context
@@ -13,7 +13,7 @@ schedules. Hand-editing on every change isn't sustainable.
 An external pipeline runs on a weekly cron, normalizes its source, and
 opens a PR against this repo with updated schedule files. Each PR fully
 replaces the three JSON files (atomic write — no accumulation across
-runs); review the diff and merge.
+runs). Merging is automatic once CI passes — see ADR 0019.
 
 The pipeline lives in a separate repository with its own ADRs covering
 fetch resilience, normalization rules (midnight dedup, month rollover),
