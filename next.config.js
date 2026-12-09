@@ -12,7 +12,7 @@ const nextConfig = {
   },
 }
 
-const { withSentryConfig } = require('@sentry/nextjs')
+const { withSentryConfig } = require('@sentry/nextjs/config')
 
 // Sentry org + project come from SENTRY_ORG / SENTRY_PROJECT env vars,
 // which the build plugin reads by default — keeps the workspace slugs

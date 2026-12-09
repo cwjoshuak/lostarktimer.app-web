@@ -43,3 +43,6 @@ yarn-error.log*
 
 # Sentry Config File
 .env.sentry-build-plugin
+
+# Written by @sentry/nextjs into Vercel build checkouts only (managed tunnel).
+/app/sentry-tunnel/
