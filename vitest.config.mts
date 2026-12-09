@@ -1,6 +1,5 @@
 import { defineConfig } from 'vitest/config'
 import react from '@vitejs/plugin-react'
-import path from 'path'
 
 export default defineConfig({
   plugins: [react()],
@@ -17,6 +16,6 @@ export default defineConfig({
     },
   },
   resolve: {
-    alias: [{ find: /^@\/(.*)$/, replacement: path.resolve(__dirname, '$1') }],
+    alias: [{ find: /^@\/(.*)$/, replacement: `${import.meta.dirname}/$1` }],
   },
 })
