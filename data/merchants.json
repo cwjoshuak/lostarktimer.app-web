@@ -1,242 +1,3463 @@
-[
-  {
-    "name": "Ben",
-    "continent": "Rethramis",
-    "locations": {
-      "Ankumo Mountain": "yvFAKTY.png",
-      "Log Hill": "CL4zHE3.png",
-      "Rethramis Border": "W0v3Rv1.png"
+{
+ "extractedAt": "2026-12-10",
+ "merchants": {
+  "70001": {
+   "npcId": 80002,
+   "name": "Ben",
+   "continent": "Rethramis",
+   "schedule": {
+    "Mon": [
+     "04:00",
+     "16:00"
+    ],
+    "Tue": [
+     "10:00",
+     "22:00"
+    ],
+    "Wed": [
+     "04:00",
+     "16:00"
+    ],
+    "Thu": [
+     "10:00",
+     "22:00"
+    ],
+    "Fri": [
+     "04:00",
+     "16:00"
+    ],
+    "Sat": [
+     "10:00",
+     "22:00"
+    ],
+    "Sun": [
+     "04:00",
+     "16:00"
+    ]
+   },
+   "spawnZones": [
+    {
+     "zoneId": 10211,
+     "name": "Loghill"
     },
-    "schedule": 3,
-    "items": {
-      "rapport": [70500000, 70500001, 70500002, 70501000],
-      "cards": [63200095, 63200094, 63200222],
-      "cooking": []
+    {
+     "zoneId": 10220,
+     "name": "Ankumo Mountain"
+    },
+    {
+     "zoneId": 10222,
+     "name": "Rethramis Border"
     }
+   ],
+   "items": [
+    {
+     "itemId": 63200011,
+     "name": "Kharmine Card",
+     "grade": 4,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200094,
+     "name": "Varut Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200095,
+     "name": "Prideholme Neria Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200222,
+     "name": "Siera Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 70501000,
+     "name": "Pit-a-Pat Chest",
+     "grade": 4,
+     "category": "rapport",
+     "icon": "all_quest_02_230"
+    },
+    {
+     "itemId": 70500000,
+     "name": "Fancier Bouquet",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "all_quest_03_133"
+    },
+    {
+     "itemId": 70500001,
+     "name": "Prideholme Potato",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "all_quest_01_108"
+    },
+    {
+     "itemId": 70500002,
+     "name": "Rethramis Holy Water",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "all_quest_01_23"
+    },
+    {
+     "itemId": 6851101,
+     "name": "[Masterwork] Artisan's Stew",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_121"
+    },
+    {
+     "itemId": 6851201,
+     "name": "[Masterwork] Artisan's Omelet",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_145"
+    },
+    {
+     "itemId": 6851301,
+     "name": "[Masterwork] Artisan's Grilled Skewers",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_169"
+    },
+    {
+     "itemId": 6851401,
+     "name": "[Masterwork] Artisan's Steak",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_193"
+    }
+   ]
   },
-  {
-    "name": "Lucas",
-    "continent": "Yudia",
-    "locations": {
-      "Ozhorn Hill": "2suO3M1.png",
-      "Saland Hill": "32mF4gP.png"
+  "70002": {
+   "npcId": 80015,
+   "name": "Lucas",
+   "continent": "Yudia",
+   "schedule": {
+    "Mon": [
+     "04:00",
+     "16:00"
+    ],
+    "Tue": [
+     "04:00",
+     "16:00"
+    ],
+    "Wed": [
+     "04:00",
+     "16:00"
+    ],
+    "Thu": [
+     "04:00",
+     "16:00"
+    ],
+    "Fri": [
+     "10:00",
+     "22:00"
+    ],
+    "Sat": [
+     "10:00",
+     "22:00"
+    ],
+    "Sun": [
+     "10:00",
+     "22:00"
+    ]
+   },
+   "spawnZones": [
+    {
+     "zoneId": 10611,
+     "name": "Saland Hill"
     },
-    "schedule": 1,
-    "items": {
-      "rapport": [70503001, 70500003, 70501001],
-      "cards": [63200185, 63200227, 63200102],
-      "cooking": []
+    {
+     "zoneId": 10619,
+     "name": "Ozhorn Hill"
     }
+   ],
+   "items": [
+    {
+     "itemId": 63200102,
+     "name": "Thunder Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200185,
+     "name": "Giant Worm Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200227,
+     "name": "Morina Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 70501001,
+     "name": "Sky Reflection Oil",
+     "grade": 4,
+     "category": "rapport",
+     "icon": "all_quest_01_117"
+    },
+    {
+     "itemId": 70500003,
+     "name": "Yudia Natural Salt",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "all_quest_01_64"
+    },
+    {
+     "itemId": 70503001,
+     "name": "Yudia Spellbook",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_8_39"
+    },
+    {
+     "itemId": 78135233,
+     "name": "Saland Hill",
+     "grade": 4,
+     "category": "other",
+     "icon": "townmusic_55"
+    },
+    {
+     "itemId": 6851101,
+     "name": "[Masterwork] Artisan's Stew",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_121"
+    },
+    {
+     "itemId": 6851201,
+     "name": "[Masterwork] Artisan's Omelet",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_145"
+    },
+    {
+     "itemId": 6851301,
+     "name": "[Masterwork] Artisan's Grilled Skewers",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_169"
+    },
+    {
+     "itemId": 6851401,
+     "name": "[Masterwork] Artisan's Steak",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_193"
+    }
+   ]
   },
-  {
-    "name": "Malone",
-    "continent": "West Luterra",
-    "locations": {
-      "Battlebound Plains": "waIAYl0.png",
-      "Bilbrin Forest": "9zXOVIH.png",
-      "Lakebar": "KB40JN3.png",
-      "Medrick Monastery": "jCa7R1i.png",
-      "Mount Zagoras": "M76MErL.png"
+  "70003": {
+   "npcId": 80017,
+   "name": "Malone",
+   "continent": "West Luterra",
+   "schedule": {
+    "Mon": [
+     "10:00",
+     "22:00"
+    ],
+    "Tue": [
+     "04:00",
+     "16:00"
+    ],
+    "Wed": [
+     "10:00",
+     "22:00"
+    ],
+    "Thu": [
+     "10:00",
+     "22:00"
+    ],
+    "Fri": [
+     "10:00",
+     "22:00"
+    ],
+    "Sat": [
+     "04:00",
+     "16:00"
+    ],
+    "Sun": [
+     "04:00",
+     "16:00"
+    ]
+   },
+   "spawnZones": [
+    {
+     "zoneId": 10811,
+     "name": "Mount Zagoras"
     },
-    "schedule": 2,
-    "items": {
-      "rapport": [70500013, 70500011, 70500006, 70501002],
-      "cards": [63200191, 63200188, 63200106],
-      "cooking": [921405]
+    {
+     "zoneId": 10812,
+     "name": "Lakebar"
+    },
+    {
+     "zoneId": 10813,
+     "name": "Medrick Monastery"
+    },
+    {
+     "zoneId": 10814,
+     "name": "Bilbrin Forest"
+    },
+    {
+     "zoneId": 10815,
+     "name": "Battlebound Plains"
     }
+   ],
+   "items": [
+    {
+     "itemId": 63200106,
+     "name": "Cassleford Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200188,
+     "name": "Cadogan Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200191,
+     "name": "Berhart Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 70501002,
+     "name": "Chain War Chronicles",
+     "grade": 4,
+     "category": "rapport",
+     "icon": "all_quest_01_155"
+    },
+    {
+     "itemId": 70500006,
+     "name": "Stalwart Cage",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "all_quest_02_46"
+    },
+    {
+     "itemId": 70500011,
+     "name": "Lakebar Tomato Juice",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_1_224"
+    },
+    {
+     "itemId": 70500013,
+     "name": "Black Rose",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "all_quest_02_95"
+    },
+    {
+     "itemId": 921405,
+     "name": "Hairplant",
+     "grade": 3,
+     "category": "cooking",
+     "icon": "use_2_139"
+    },
+    {
+     "itemId": 6851101,
+     "name": "[Masterwork] Artisan's Stew",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_121"
+    },
+    {
+     "itemId": 6851201,
+     "name": "[Masterwork] Artisan's Omelet",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_145"
+    },
+    {
+     "itemId": 6851301,
+     "name": "[Masterwork] Artisan's Grilled Skewers",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_169"
+    },
+    {
+     "itemId": 6851401,
+     "name": "[Masterwork] Artisan's Steak",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_193"
+    }
+   ]
   },
-  {
-    "name": "Morris",
-    "continent": "East Luterra",
-    "locations": {
-      "Dyorika Plain": "GSECxpe.png",
-      "Flowering Orchard": "oqTzPl3.png",
-      "Sunbright Hill": "tC2tklW.png"
+  "70004": {
+   "npcId": 80018,
+   "name": "Morris",
+   "continent": "East Luterra",
+   "schedule": {
+    "Mon": [
+     "04:00",
+     "16:00"
+    ],
+    "Tue": [
+     "04:00",
+     "16:00"
+    ],
+    "Wed": [
+     "04:00",
+     "16:00"
+    ],
+    "Thu": [
+     "04:00",
+     "16:00"
+    ],
+    "Fri": [
+     "10:00",
+     "22:00"
+    ],
+    "Sat": [
+     "10:00",
+     "22:00"
+    ],
+    "Sun": [
+     "10:00",
+     "22:00"
+    ]
+   },
+   "spawnZones": [
+    {
+     "zoneId": 10816,
+     "name": "Dyorika Plain"
     },
-    "schedule": 1,
-    "items": {
-      "rapport": [70500012, 70500007, 70500008, 70501002],
-      "cards": [63200192, 63200226, 63200104, 63200024],
-      "cooking": [931505]
+    {
+     "zoneId": 10817,
+     "name": "Sunbright Hill"
+    },
+    {
+     "zoneId": 10818,
+     "name": "Flowering Orchard"
     }
+   ],
+   "items": [
+    {
+     "itemId": 63200006,
+     "name": "Delain Armen Card",
+     "grade": 4,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200005,
+     "name": "Zinnervale Card",
+     "grade": 4,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200104,
+     "name": "Meehan Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200226,
+     "name": "Morpheo Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200192,
+     "name": "Brinewt Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 70501002,
+     "name": "Chain War Chronicles",
+     "grade": 4,
+     "category": "rapport",
+     "icon": "all_quest_01_155"
+    },
+    {
+     "itemId": 70500007,
+     "name": "Dyorika Straw Hat",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "all_quest_01_183"
+    },
+    {
+     "itemId": 70500008,
+     "name": "Model of Luterra's Sword",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "all_quest_01_161"
+    },
+    {
+     "itemId": 70500012,
+     "name": "Azenaporium Brooch",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "all_quest_01_57"
+    },
+    {
+     "itemId": 931505,
+     "name": "Dry-Aged Meat",
+     "grade": 2,
+     "category": "cooking",
+     "icon": "use_2_193"
+    },
+    {
+     "itemId": 6851101,
+     "name": "[Masterwork] Artisan's Stew",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_121"
+    },
+    {
+     "itemId": 6851201,
+     "name": "[Masterwork] Artisan's Omelet",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_145"
+    },
+    {
+     "itemId": 6851301,
+     "name": "[Masterwork] Artisan's Grilled Skewers",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_169"
+    },
+    {
+     "itemId": 6851401,
+     "name": "[Masterwork] Artisan's Steak",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_193"
+    }
+   ]
   },
-  {
-    "name": "Burt",
-    "continent": "East Luterra",
-    "locations": {
-      "Blackrose Chapel": "9f2phQi.png",
-      "Boreas Domain": "zVtnPxO.png",
-      "Croconys Seashore North": "QATQXGj.png",
-      "Croconys Seashore South": "f1En5HM.png",
-      "Leyar Terrace": "ZM5Nt76.png"
+  "70005": {
+   "npcId": 80003,
+   "name": "Burt",
+   "continent": "East Luterra",
+   "schedule": {
+    "Mon": [
+     "10:00",
+     "22:00"
+    ],
+    "Tue": [
+     "04:00",
+     "16:00"
+    ],
+    "Wed": [
+     "10:00",
+     "22:00"
+    ],
+    "Thu": [
+     "10:00",
+     "22:00"
+    ],
+    "Fri": [
+     "10:00",
+     "22:00"
+    ],
+    "Sat": [
+     "04:00",
+     "16:00"
+    ],
+    "Sun": [
+     "04:00",
+     "16:00"
+    ]
+   },
+   "spawnZones": [
+    {
+     "zoneId": 10819,
+     "name": "Blackrose Chapel"
     },
-    "schedule": 2,
-    "items": {
-      "rapport": [70500012, 70500007, 70500008, 70501002],
-      "cards": [63200111, 63200118, 63200024],
-      "cooking": [931512]
+    {
+     "zoneId": 10820,
+     "name": "Leyar Terrace"
+    },
+    {
+     "zoneId": 10821,
+     "name": "Borea's Domain"
+    },
+    {
+     "zoneId": 10823,
+     "name": "Croconys Seashore"
     }
+   ],
+   "items": [
+    {
+     "itemId": 63200018,
+     "name": "Luterra Card",
+     "grade": 4,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200002,
+     "name": "Valtan Card",
+     "grade": 4,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200118,
+     "name": "Nox Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200111,
+     "name": "Seria Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200195,
+     "name": "Executor Solas Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 70501002,
+     "name": "Chain War Chronicles",
+     "grade": 4,
+     "category": "rapport",
+     "icon": "all_quest_01_155"
+    },
+    {
+     "itemId": 70500007,
+     "name": "Dyorika Straw Hat",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "all_quest_01_183"
+    },
+    {
+     "itemId": 70500008,
+     "name": "Model of Luterra's Sword",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "all_quest_01_161"
+    },
+    {
+     "itemId": 70500012,
+     "name": "Azenaporium Brooch",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "all_quest_01_57"
+    },
+    {
+     "itemId": 931512,
+     "name": "Hot Chocolate Coffee",
+     "grade": 2,
+     "category": "other",
+     "icon": "all_quest_02_32"
+    },
+    {
+     "itemId": 78135216,
+     "name": "Luterra Castle",
+     "grade": 4,
+     "category": "other",
+     "icon": "townmusic_21"
+    },
+    {
+     "itemId": 6851101,
+     "name": "[Masterwork] Artisan's Stew",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_121"
+    },
+    {
+     "itemId": 6851201,
+     "name": "[Masterwork] Artisan's Omelet",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_145"
+    },
+    {
+     "itemId": 6851301,
+     "name": "[Masterwork] Artisan's Grilled Skewers",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_169"
+    },
+    {
+     "itemId": 6851401,
+     "name": "[Masterwork] Artisan's Steak",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_193"
+    }
+   ]
   },
-  {
-    "name": "Oliver",
-    "continent": "Tortoyk",
-    "locations": {
-      "Forest of Giants": "syPpeL5.png",
-      "Seaswept Woods": "hI0Vezm.png",
-      "Skyreach Steppe": "x64d9w3.png",
-      "Sweetwater Forest": "aHDyBpo.png"
+  "70006": {
+   "npcId": 80019,
+   "name": "Oliver",
+   "continent": "Tortoyk",
+   "schedule": {
+    "Mon": [
+     "10:00",
+     "22:00"
+    ],
+    "Tue": [
+     "04:00",
+     "16:00"
+    ],
+    "Wed": [
+     "10:00",
+     "22:00"
+    ],
+    "Thu": [
+     "10:00",
+     "22:00"
+    ],
+    "Fri": [
+     "10:00",
+     "22:00"
+    ],
+    "Sat": [
+     "04:00",
+     "16:00"
+    ],
+    "Sun": [
+     "04:00",
+     "16:00"
+    ]
+   },
+   "spawnZones": [
+    {
+     "zoneId": 11011,
+     "name": "Seaswept Woods"
     },
-    "schedule": 2,
-    "items": {
-      "rapport": [70500015, 70500016, 70500014, 70501003],
-      "cards": [63200197, 63200122, 63200030],
-      "cooking": []
+    {
+     "zoneId": 11012,
+     "name": "Sweetwater Forest"
+    },
+    {
+     "zoneId": 11013,
+     "name": "Skyreach Steppe"
+    },
+    {
+     "zoneId": 11014,
+     "name": "Forest of Giants"
     }
+   ],
+   "items": [
+    {
+     "itemId": 63200030,
+     "name": "Mokamoka Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200122,
+     "name": "Guardian Eolh Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200121,
+     "name": "Hybee Executioner Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200197,
+     "name": "Egg of Creation Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 70501003,
+     "name": "Shy Wind Flower Pollen",
+     "grade": 4,
+     "category": "rapport",
+     "icon": "all_quest_01_66"
+    },
+    {
+     "itemId": 70500016,
+     "name": "Oversized Ladybug Doll",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "all_quest_03_113"
+    },
+    {
+     "itemId": 70500014,
+     "name": "Round Glass Fragment",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_3_129"
+    },
+    {
+     "itemId": 70500015,
+     "name": "Mokoko Carrot",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "all_quest_01_172"
+    },
+    {
+     "itemId": 6851101,
+     "name": "[Masterwork] Artisan's Stew",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_121"
+    },
+    {
+     "itemId": 6851201,
+     "name": "[Masterwork] Artisan's Omelet",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_145"
+    },
+    {
+     "itemId": 6851301,
+     "name": "[Masterwork] Artisan's Grilled Skewers",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_169"
+    },
+    {
+     "itemId": 6851401,
+     "name": "[Masterwork] Artisan's Steak",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_193"
+    }
+   ]
   },
-  {
-    "name": "Mac",
-    "continent": "Anikka",
-    "locations": {
-      "Delphi Township": "ure8D2G.png",
-      "Melody Forest": "mirR1MN.png",
-      "Prisma Valley": "DT9pMA2.png",
-      "Rattan Hill": "SsV57qW.png",
-      "Twilight Mists": "DChixrV.png"
+  "70007": {
+   "npcId": 80016,
+   "name": "Mac",
+   "continent": "Anikka",
+   "schedule": {
+    "Mon": [
+     "04:00",
+     "16:00"
+    ],
+    "Tue": [
+     "04:00",
+     "16:00"
+    ],
+    "Wed": [
+     "04:00",
+     "16:00"
+    ],
+    "Thu": [
+     "04:00",
+     "16:00"
+    ],
+    "Fri": [
+     "10:00",
+     "22:00"
+    ],
+    "Sat": [
+     "10:00",
+     "22:00"
+    ],
+    "Sun": [
+     "10:00",
+     "22:00"
+    ]
+   },
+   "spawnZones": [
+    {
+     "zoneId": 10721,
+     "name": "Delphi Township"
     },
-    "schedule": 1,
-    "items": {
-      "rapport": [70503000, 70501004],
-      "cards": [63200206, 63200205, 63200228, 63200008],
-      "cooking": []
+    {
+     "zoneId": 10722,
+     "name": "Rattan Hill"
+    },
+    {
+     "zoneId": 10723,
+     "name": "Melody Forest"
+    },
+    {
+     "zoneId": 10724,
+     "name": "Prisma Valley"
+    },
+    {
+     "zoneId": 10725,
+     "name": "Twilight Mists"
     }
+   ],
+   "items": [
+    {
+     "itemId": 63200008,
+     "name": "Wei Card",
+     "grade": 4,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200017,
+     "name": "Guardian Luen Card",
+     "grade": 4,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200019,
+     "name": "Sien Card",
+     "grade": 4,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200009,
+     "name": "Vykas Card",
+     "grade": 4,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200205,
+     "name": "Sir Druden Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200206,
+     "name": "Sir Valleylead Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200228,
+     "name": "Madam Moonscent Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 70503000,
+     "name": "Tournament Entrance Stamp",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_8_38"
+    },
+    {
+     "itemId": 70501004,
+     "name": "Angler's Fishing Pole",
+     "grade": 4,
+     "category": "rapport",
+     "icon": "lifelevel_01_59"
+    },
+    {
+     "itemId": 78135228,
+     "name": "Changhun",
+     "grade": 4,
+     "category": "other",
+     "icon": "townmusic_50"
+    },
+    {
+     "itemId": 78135232,
+     "name": "Delphi Township",
+     "grade": 4,
+     "category": "other",
+     "icon": "townmusic_54"
+    },
+    {
+     "itemId": 6851101,
+     "name": "[Masterwork] Artisan's Stew",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_121"
+    },
+    {
+     "itemId": 6851201,
+     "name": "[Masterwork] Artisan's Omelet",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_145"
+    },
+    {
+     "itemId": 6851301,
+     "name": "[Masterwork] Artisan's Grilled Skewers",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_169"
+    },
+    {
+     "itemId": 6851401,
+     "name": "[Masterwork] Artisan's Steak",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_193"
+    },
+    {
+     "itemId": 6836135,
+     "name": "Secret Pouch: Primal Pouch",
+     "grade": 4,
+     "category": "other",
+     "icon": "lifelevel_02_99"
+    }
+   ]
   },
-  {
-    "name": "Nox",
-    "continent": "Arthetine",
-    "locations": {
-      "Arid Path": "HXtkwg3.png",
-      "Nebelhorn": "1z8DpSK.png",
-      "Riza Falls": "gErMCEi.png",
-      "Scraplands": "fhR7bvF.png",
-      "Totrich": "MHmE0lW.png",
-      "Windbringer Hill": "Kwnt0uN.png"
+  "70008": {
+   "npcId": 80014,
+   "name": "Nox",
+   "continent": "Arthetine",
+   "schedule": {
+    "Mon": [
+     "10:00",
+     "22:00"
+    ],
+    "Tue": [
+     "04:00",
+     "16:00"
+    ],
+    "Wed": [
+     "10:00",
+     "22:00"
+    ],
+    "Thu": [
+     "10:00",
+     "22:00"
+    ],
+    "Fri": [
+     "10:00",
+     "22:00"
+    ],
+    "Sat": [
+     "04:00",
+     "16:00"
+    ],
+    "Sun": [
+     "04:00",
+     "16:00"
+    ]
+   },
+   "spawnZones": [
+    {
+     "zoneId": 10421,
+     "name": "Arid Path"
     },
-    "schedule": 2,
-    "items": {
-      "rapport": [70503006, 70501005],
-      "cards": [63200174, 63200136, 63200035],
-      "cooking": [920404]
+    {
+     "zoneId": 10422,
+     "name": "Scraplands"
+    },
+    {
+     "zoneId": 10423,
+     "name": "Nebelhorn"
+    },
+    {
+     "zoneId": 10424,
+     "name": "Windbringer Hills"
+    },
+    {
+     "zoneId": 10425,
+     "name": "Totrich"
+    },
+    {
+     "zoneId": 10426,
+     "name": "Riza Falls"
     }
+   ],
+   "items": [
+    {
+     "itemId": 63200010,
+     "name": "Akkan Card",
+     "grade": 4,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200035,
+     "name": "Krause Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200136,
+     "name": "Stern Neria Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200174,
+     "name": "Bergstrom Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 70503006,
+     "name": "Energy X7 Capsule",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_8_42"
+    },
+    {
+     "itemId": 70501005,
+     "name": "Fine Gramophone",
+     "grade": 4,
+     "category": "rapport",
+     "icon": "all_quest_01_90"
+    },
+    {
+     "itemId": 920404,
+     "name": "Adrenaline Boost Fluid",
+     "grade": 2,
+     "category": "cooking",
+     "icon": "all_quest_01_31"
+    },
+    {
+     "itemId": 6851101,
+     "name": "[Masterwork] Artisan's Stew",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_121"
+    },
+    {
+     "itemId": 6851201,
+     "name": "[Masterwork] Artisan's Omelet",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_145"
+    },
+    {
+     "itemId": 6851301,
+     "name": "[Masterwork] Artisan's Grilled Skewers",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_169"
+    },
+    {
+     "itemId": 6851401,
+     "name": "[Masterwork] Artisan's Steak",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_193"
+    }
+   ]
   },
-  {
-    "name": "Peter",
-    "continent": "North Vern",
-    "locations": {
-      "Balankar Mountains": "PahvMKB.png",
-      "Fesnar Highland": "IQ34OqG.png",
-      "Parna Forest": "thufgcH.png",
-      "Port Krona": "oE1L9kV.png",
-      "Vernese Forest": "oAQRo61.png"
+  "70009": {
+   "npcId": 80020,
+   "name": "Peter",
+   "continent": "North Vern",
+   "schedule": {
+    "Mon": [
+     "04:00",
+     "16:00"
+    ],
+    "Tue": [
+     "10:00",
+     "22:00"
+    ],
+    "Wed": [
+     "04:00",
+     "16:00"
+    ],
+    "Thu": [
+     "10:00",
+     "22:00"
+    ],
+    "Fri": [
+     "04:00",
+     "16:00"
+    ],
+    "Sat": [
+     "10:00",
+     "22:00"
+    ],
+    "Sun": [
+     "04:00",
+     "16:00"
+    ]
+   },
+   "spawnZones": [
+    {
+     "zoneId": 11111,
+     "name": "Port Krona"
     },
-    "schedule": 3,
-    "items": {
-      "rapport": [70500026, 70500028, 70500024, 70500025, 70500027, 70501006],
-      "cards": [63200148, 63200146, 63200039],
-      "cooking": []
+    {
+     "zoneId": 11112,
+     "name": "Parna Forest"
+    },
+    {
+     "zoneId": 11113,
+     "name": "Fesnar Highland"
+    },
+    {
+     "zoneId": 11114,
+     "name": "Vernese Forest"
+    },
+    {
+     "zoneId": 11115,
+     "name": "Balankar Mountains"
     }
+   ],
+   "items": [
+    {
+     "itemId": 63200039,
+     "name": "Thar Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200146,
+     "name": "Gideon Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200148,
+     "name": "Payla Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 70501006,
+     "name": "Vern's Founding Coin",
+     "grade": 4,
+     "category": "rapport",
+     "icon": "all_quest_01_253"
+    },
+    {
+     "itemId": 70500024,
+     "name": "Magick Cloth",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "all_quest_01_207"
+    },
+    {
+     "itemId": 70500025,
+     "name": "Crystallized Magick",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "all_quest_02_71"
+    },
+    {
+     "itemId": 70500026,
+     "name": "Exquisite Music Box",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "all_quest_01_56"
+    },
+    {
+     "itemId": 70500027,
+     "name": "Queen's Knights Application",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "all_quest_01_141"
+    },
+    {
+     "itemId": 70500028,
+     "name": "Goblin Yam",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "all_quest_01_105"
+    },
+    {
+     "itemId": 78135229,
+     "name": "Vern Castle",
+     "grade": 4,
+     "category": "other",
+     "icon": "townmusic_51"
+    },
+    {
+     "itemId": 889702,
+     "name": "Masterpiece #2",
+     "grade": 3,
+     "category": "other",
+     "icon": "tokenitem_2"
+    },
+    {
+     "itemId": 6851101,
+     "name": "[Masterwork] Artisan's Stew",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_121"
+    },
+    {
+     "itemId": 6851201,
+     "name": "[Masterwork] Artisan's Omelet",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_145"
+    },
+    {
+     "itemId": 6851301,
+     "name": "[Masterwork] Artisan's Grilled Skewers",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_169"
+    },
+    {
+     "itemId": 6851401,
+     "name": "[Masterwork] Artisan's Steak",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_193"
+    }
+   ]
   },
-  {
-    "name": "Jeffrey",
-    "continent": "Shushire",
-    "locations": {
-      "Bitterwind Hill": "7JV4gol.png",
-      "Frozen Sea": "P6s2yVy.png",
-      "Iceblood Plateau": "cjle1Ej.png",
-      "Icewing Heights": "bZYrlmi.png",
-      "Lake Eternity": "0enqUWE.png"
+  "70010": {
+   "npcId": 80013,
+   "name": "Jeffrey",
+   "continent": "Shushire",
+   "schedule": {
+    "Mon": [
+     "04:00",
+     "16:00"
+    ],
+    "Tue": [
+     "04:00",
+     "16:00"
+    ],
+    "Wed": [
+     "04:00",
+     "16:00"
+    ],
+    "Thu": [
+     "04:00",
+     "16:00"
+    ],
+    "Fri": [
+     "10:00",
+     "22:00"
+    ],
+    "Sat": [
+     "10:00",
+     "22:00"
+    ],
+    "Sun": [
+     "10:00",
+     "22:00"
+    ]
+   },
+   "spawnZones": [
+    {
+     "zoneId": 10321,
+     "name": "Frozen Sea"
     },
-    "schedule": 1,
-    "items": {
-      "rapport": [70503005, 70501007],
-      "cards": [63200209, 63200144, 63200038],
-      "cooking": [930605]
+    {
+     "zoneId": 10322,
+     "name": "Bitterwind Hill"
+    },
+    {
+     "zoneId": 10323,
+     "name": "Iceblood Plateau"
+    },
+    {
+     "zoneId": 10324,
+     "name": "Lake Eternity"
+    },
+    {
+     "zoneId": 10325,
+     "name": "Icewing Heights"
     }
+   ],
+   "items": [
+    {
+     "itemId": 63200038,
+     "name": "Madnick Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200209,
+     "name": "Javern Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200144,
+     "name": "Sian Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 70503005,
+     "name": "Splendid Essence",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_8_41"
+    },
+    {
+     "itemId": 70501007,
+     "name": "Sirius's Holy Book",
+     "grade": 4,
+     "category": "rapport",
+     "icon": "all_quest_03_4"
+    },
+    {
+     "itemId": 930605,
+     "name": "Sapphire Sardine",
+     "grade": 2,
+     "category": "other",
+     "icon": "use_3_167"
+    },
+    {
+     "itemId": 78135227,
+     "name": "Iceblood Plateau",
+     "grade": 4,
+     "category": "other",
+     "icon": "townmusic_49"
+    },
+    {
+     "itemId": 6851101,
+     "name": "[Masterwork] Artisan's Stew",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_121"
+    },
+    {
+     "itemId": 6851201,
+     "name": "[Masterwork] Artisan's Omelet",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_145"
+    },
+    {
+     "itemId": 6851301,
+     "name": "[Masterwork] Artisan's Grilled Skewers",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_169"
+    },
+    {
+     "itemId": 6851401,
+     "name": "[Masterwork] Artisan's Steak",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_193"
+    }
+   ]
   },
-  {
-    "name": "Aricer",
-    "continent": "Rohendel",
-    "locations": {
-      "Breezesome Brae": "GYV2jEK.png",
-      "Elzowins Shade": "VP1zYx0.png",
-      "Glass Lotus Lake": "FZJjRf4.png",
-      "Lake Shiverwave": "kRuC2GT.png",
-      "Xeneela Ruins": "D2o5eDU.png"
+  "70011": {
+   "npcId": 80022,
+   "name": "Aricer",
+   "continent": "Rohendel",
+   "schedule": {
+    "Mon": [
+     "10:00",
+     "22:00"
+    ],
+    "Tue": [
+     "04:00",
+     "16:00"
+    ],
+    "Wed": [
+     "10:00",
+     "22:00"
+    ],
+    "Thu": [
+     "10:00",
+     "22:00"
+    ],
+    "Fri": [
+     "10:00",
+     "22:00"
+    ],
+    "Sat": [
+     "04:00",
+     "16:00"
+    ],
+    "Sun": [
+     "04:00",
+     "16:00"
+    ]
+   },
+   "spawnZones": [
+    {
+     "zoneId": 10121,
+     "name": "Lake Shiverwave"
     },
-    "schedule": 2,
-    "items": {
-      "rapport": [70500056, 70500034, 70500033, 70501010],
-      "cards": [63200108, 63200158, 63200050],
-      "cooking": [930902]
+    {
+     "zoneId": 10122,
+     "name": "Glass Lotus Lake"
+    },
+    {
+     "zoneId": 10123,
+     "name": "Breezesome Brae"
+    },
+    {
+     "zoneId": 10124,
+     "name": "Xeneela Ruins"
+    },
+    {
+     "zoneId": 10125,
+     "name": "Elzowin's Shade"
     }
+   ],
+   "items": [
+    {
+     "itemId": 63200015,
+     "name": "Azena and Inanna Card",
+     "grade": 4,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200050,
+     "name": "Gnosis Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200158,
+     "name": "Lenora Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200108,
+     "name": "Alifer Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200219,
+     "name": "Phantom Knight Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 70501010,
+     "name": "Sylvain Queens' Blessing",
+     "grade": 4,
+     "category": "rapport",
+     "icon": "use_7_133"
+    },
+    {
+     "itemId": 70500033,
+     "name": "Soundstone of Dawn",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_6_10"
+    },
+    {
+     "itemId": 70500034,
+     "name": "Elemental's Feather",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_6_11"
+    },
+    {
+     "itemId": 70500056,
+     "name": "Danube's Earrings",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_7_132"
+    },
+    {
+     "itemId": 930902,
+     "name": "Pit-A-Pat Macaron",
+     "grade": 3,
+     "category": "other",
+     "icon": "use_5_213"
+    },
+    {
+     "itemId": 78135219,
+     "name": "Rothun",
+     "grade": 4,
+     "category": "other",
+     "icon": "townmusic_28"
+    },
+    {
+     "itemId": 6851101,
+     "name": "[Masterwork] Artisan's Stew",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_121"
+    },
+    {
+     "itemId": 6851201,
+     "name": "[Masterwork] Artisan's Omelet",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_145"
+    },
+    {
+     "itemId": 6851301,
+     "name": "[Masterwork] Artisan's Grilled Skewers",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_169"
+    },
+    {
+     "itemId": 6851401,
+     "name": "[Masterwork] Artisan's Steak",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_193"
+    }
+   ]
   },
-  {
-    "name": "Laitir",
-    "continent": "Yorn",
-    "locations": {
-      "Black Anvil Mine": "3NMX3tZ.png",
-      "Hall of Promise": "CYINka2.png",
-      "Iron Hammer Mine": "17PcN7E.png",
-      "Unfinished Garden": "wrg1bmq.png",
-      "Yorn's Cradle": "vVnvyG9.png"
+  "70012": {
+   "npcId": 26585,
+   "name": "Laitir",
+   "continent": "Yorn",
+   "schedule": {
+    "Mon": [
+     "04:00",
+     "16:00"
+    ],
+    "Tue": [
+     "10:00",
+     "22:00"
+    ],
+    "Wed": [
+     "04:00",
+     "16:00"
+    ],
+    "Thu": [
+     "10:00",
+     "22:00"
+    ],
+    "Fri": [
+     "04:00",
+     "16:00"
+    ],
+    "Sat": [
+     "10:00",
+     "22:00"
+    ],
+    "Sun": [
+     "04:00",
+     "16:00"
+    ]
+   },
+   "spawnZones": [
+    {
+     "zoneId": 11311,
+     "name": "Yorn's Cradle"
     },
-    "schedule": 3,
-    "items": {
-      "rapport": [70503008, 70500037],
-      "cards": [63200164, 63200165, 63200053],
-      "cooking": [920701]
+    {
+     "zoneId": 11312,
+     "name": "Unfinished Garden"
+    },
+    {
+     "zoneId": 11313,
+     "name": "Black Anvil Mine"
+    },
+    {
+     "zoneId": 11314,
+     "name": "Iron Hammer Mine"
+    },
+    {
+     "zoneId": 11315,
+     "name": "Hall of Promise"
     }
+   ],
+   "items": [
+    {
+     "itemId": 63200016,
+     "name": "Balthorr Card",
+     "grade": 4,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200020,
+     "name": "Galatur Card",
+     "grade": 4,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200053,
+     "name": "Kaysarr Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200164,
+     "name": "Great Castle Neria Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200165,
+     "name": "Piyer Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 70500037,
+     "name": "Fargar's Beer",
+     "grade": 4,
+     "category": "rapport",
+     "icon": "use_6_84"
+    },
+    {
+     "itemId": 70503008,
+     "name": "Piyer's Secret Textbook",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_8_44"
+    },
+    {
+     "itemId": 920701,
+     "name": "Back Alley Rum",
+     "grade": 1,
+     "category": "cooking",
+     "icon": "use_6_49"
+    },
+    {
+     "itemId": 78135220,
+     "name": "Great Castle",
+     "grade": 4,
+     "category": "other",
+     "icon": "townmusic_30"
+    },
+    {
+     "itemId": 6851101,
+     "name": "[Masterwork] Artisan's Stew",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_121"
+    },
+    {
+     "itemId": 6851201,
+     "name": "[Masterwork] Artisan's Omelet",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_145"
+    },
+    {
+     "itemId": 6851301,
+     "name": "[Masterwork] Artisan's Grilled Skewers",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_169"
+    },
+    {
+     "itemId": 6851401,
+     "name": "[Masterwork] Artisan's Steak",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_193"
+    }
+   ]
   },
-  {
-    "name": "Dorella",
-    "continent": "Feiton",
-    "locations": {
-      "Kalaja": "ajlrAvm.png"
-    },
-    "schedule": 1,
-    "items": {
-      "rapport": [70500040, 70500038, 70500039, 70501008],
-      "cards": [63200171, 63200170, 63200057],
-      "cooking": [921004]
+  "70013": {
+   "npcId": 41182,
+   "name": "Dorella",
+   "continent": "Feiton",
+   "schedule": {
+    "Mon": [
+     "04:00",
+     "16:00"
+    ],
+    "Tue": [
+     "04:00",
+     "16:00"
+    ],
+    "Wed": [
+     "04:00",
+     "16:00"
+    ],
+    "Thu": [
+     "04:00",
+     "16:00"
+    ],
+    "Fri": [
+     "10:00",
+     "22:00"
+    ],
+    "Sat": [
+     "10:00",
+     "22:00"
+    ],
+    "Sun": [
+     "10:00",
+     "22:00"
+    ]
+   },
+   "spawnZones": [
+    {
+     "zoneId": 10901,
+     "name": "Kalaja"
     }
+   ],
+   "items": [
+    {
+     "itemId": 63200057,
+     "name": "Kaldor Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200058,
+     "name": "Jederico Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200170,
+     "name": "Levi Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200171,
+     "name": "Goulding Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 70501008,
+     "name": "Red Moon Tears",
+     "grade": 4,
+     "category": "rapport",
+     "icon": "use_6_231"
+    },
+    {
+     "itemId": 70500038,
+     "name": "Broken Dagger",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_6_228"
+    },
+    {
+     "itemId": 70500039,
+     "name": "Book of Survival",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_6_229"
+    },
+    {
+     "itemId": 70500040,
+     "name": "Desiccated Wooden Statue",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_6_230"
+    },
+    {
+     "itemId": 921004,
+     "name": "Blood Pudding Chunk",
+     "grade": 2,
+     "category": "cooking",
+     "icon": "use_2_24"
+    },
+    {
+     "itemId": 78135221,
+     "name": "Feiton",
+     "grade": 4,
+     "category": "other",
+     "icon": "townmusic_31"
+    },
+    {
+     "itemId": 78135230,
+     "name": "Kalaja",
+     "grade": 4,
+     "category": "other",
+     "icon": "townmusic_52"
+    },
+    {
+     "itemId": 6851101,
+     "name": "[Masterwork] Artisan's Stew",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_121"
+    },
+    {
+     "itemId": 6851201,
+     "name": "[Masterwork] Artisan's Omelet",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_145"
+    },
+    {
+     "itemId": 6851301,
+     "name": "[Masterwork] Artisan's Grilled Skewers",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_169"
+    },
+    {
+     "itemId": 6851401,
+     "name": "[Masterwork] Artisan's Steak",
+     "grade": 1,
+     "category": "other",
+     "icon": "use_8_193"
+    }
+   ]
   },
-  {
-    "name": "Rayni",
-    "continent": "Punika",
-    "locations": {
-      "Tideshelf Path": "k47Nxtg.png",
-      "Starsand Beach": "wZhsbu0.png",
-      "Tikatika Colony": "GUpNFlg.png",
-      "Secret Forest": "K5cVDTh.png"
+  "70014": {
+   "npcId": 80059,
+   "name": "Rayni",
+   "continent": "Punika",
+   "schedule": {
+    "Mon": [
+     "10:00",
+     "22:00"
+    ],
+    "Tue": [
+     "04:00",
+     "16:00"
+    ],
+    "Wed": [
+     "10:00",
+     "22:00"
+    ],
+    "Thu": [
+     "10:00",
+     "22:00"
+    ],
+    "Fri": [
+     "10:00",
+     "22:00"
+    ],
+    "Sat": [
+     "04:00",
+     "16:00"
+    ],
+    "Sun": [
+     "04:00",
+     "16:00"
+    ]
+   },
+   "spawnZones": [
+    {
+     "zoneId": 11411,
+     "name": "Tideshelf Path"
     },
-    "schedule": 2,
-    "items": {
-      "rapport": [70500060, 70500059, 70500061, 70501011],
-      "cards": [63200308, 63200310, 63200309, 63200305],
-      "cooking": [920803]
+    {
+     "zoneId": 11412,
+     "name": "Starsand Beach"
+    },
+    {
+     "zoneId": 11413,
+     "name": "Tikatika Colony"
+    },
+    {
+     "zoneId": 11414,
+     "name": "Secret Forest"
     }
+   ],
+   "items": [
+    {
+     "itemId": 63200311,
+     "name": "Weakened Kakul-Saydon Card",
+     "grade": 4,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200007,
+     "name": "Kakul-Saydon Card",
+     "grade": 4,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200305,
+     "name": "Albion Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200308,
+     "name": "Seto Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200309,
+     "name": "Cicerra Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200310,
+     "name": "Stella Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 70501011,
+     "name": "Oreha Viewing Stone",
+     "grade": 4,
+     "category": "rapport",
+     "icon": "use_7_137"
+    },
+    {
+     "itemId": 70500059,
+     "name": "Hollowfruit",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_7_134"
+    },
+    {
+     "itemId": 70500060,
+     "name": "Piñata Crafting Set",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_7_135"
+    },
+    {
+     "itemId": 70500061,
+     "name": "Rainbow Tikatika Flower",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_7_136"
+    },
+    {
+     "itemId": 920803,
+     "name": "Raw Boar Meat",
+     "grade": 2,
+     "category": "cooking",
+     "icon": "all_quest_02_126"
+    },
+    {
+     "itemId": 6836001,
+     "name": "Secret Pouch: Mysterious Green Pouch",
+     "grade": 3,
+     "category": "other",
+     "icon": "lifelevel_01_249"
+    },
+    {
+     "itemId": 6836003,
+     "name": "Secret Pouch: Soft Pouch",
+     "grade": 3,
+     "category": "other",
+     "icon": "lifelevel_01_235"
+    },
+    {
+     "itemId": 6836005,
+     "name": "Secret Pouch: Splendid Platinum Pouch",
+     "grade": 3,
+     "category": "other",
+     "icon": "lifelevel_01_251"
+    },
+    {
+     "itemId": 78135231,
+     "name": "Nia Village",
+     "grade": 4,
+     "category": "other",
+     "icon": "townmusic_53"
+    },
+    {
+     "itemId": 78135249,
+     "name": "Starsand Beach",
+     "grade": 4,
+     "category": "other",
+     "icon": "townmusic_56"
+    }
+   ]
   },
-  {
-    "name": "Evan",
-    "continent": "South Vern",
-    "locations": {
-      "Candaria Territory": "Lk5fSpk.png",
-      "Bellion Ruins": "wv9ZpK4.png"
+  "70015": {
+   "npcId": 43998,
+   "name": "Evan",
+   "continent": "South Vern",
+   "schedule": {
+    "Mon": [
+     "04:00",
+     "16:00"
+    ],
+    "Tue": [
+     "10:00",
+     "22:00"
+    ],
+    "Wed": [
+     "04:00",
+     "16:00"
+    ],
+    "Thu": [
+     "10:00",
+     "22:00"
+    ],
+    "Fri": [
+     "04:00",
+     "16:00"
+    ],
+    "Sat": [
+     "10:00",
+     "22:00"
+    ],
+    "Sun": [
+     "04:00",
+     "16:00"
+    ]
+   },
+   "spawnZones": [
+    {
+     "zoneId": 11611,
+     "name": "Candaria Territory"
     },
-    "schedule": 3,
-    "items": {
-      "rapport": [70500063, 70500062, 70500064, 70501012],
-      "cards": [63200407, 63200408, 63200402, 63200404, 63200403],
-      "cooking": []
+    {
+     "zoneId": 11612,
+     "name": "Bellion Ruins"
     }
+   ],
+   "items": [
+    {
+     "itemId": 63200013,
+     "name": "Brelshaza Card",
+     "grade": 4,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200024,
+     "name": "Thunderwings Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200402,
+     "name": "Lujean Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200403,
+     "name": "Xereon Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200404,
+     "name": "Vern Zenlord Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200407,
+     "name": "Satra Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200408,
+     "name": "Killian Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 70501012,
+     "name": "Necromancer's Records",
+     "grade": 4,
+     "category": "rapport",
+     "icon": "use_9_212"
+    },
+    {
+     "itemId": 70500062,
+     "name": "Febre Potion",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_9_209"
+    },
+    {
+     "itemId": 70500063,
+     "name": "Feather Fan",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_9_210"
+    },
+    {
+     "itemId": 70500064,
+     "name": "Mockup Firefly",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_9_211"
+    },
+    {
+     "itemId": 65107014,
+     "name": "Focus",
+     "grade": 4,
+     "category": "other",
+     "icon": "use_7_200"
+    },
+    {
+     "itemId": 6836007,
+     "name": "Secret Pouch: Tough Leather Pouch",
+     "grade": 3,
+     "category": "other",
+     "icon": "lifelevel_01_246"
+    },
+    {
+     "itemId": 6836010,
+     "name": "Secret Pouch: Marvelous Magick Pouch",
+     "grade": 3,
+     "category": "other",
+     "icon": "lifelevel_01_238"
+    },
+    {
+     "itemId": 6836012,
+     "name": "Secret Pouch: Gem-Studded Pouch",
+     "grade": 3,
+     "category": "other",
+     "icon": "lifelevel_01_248"
+    },
+    {
+     "itemId": 78135235,
+     "name": "Bellion Ruins",
+     "grade": 4,
+     "category": "other",
+     "icon": "townmusic_74"
+    },
+    {
+     "itemId": 78135236,
+     "name": "Candaria Territory",
+     "grade": 4,
+     "category": "other",
+     "icon": "townmusic_75"
+    }
+   ]
+  },
+  "70016": {
+   "npcId": 44959,
+   "name": "Serihan",
+   "continent": "Rowen",
+   "schedule": {
+    "Mon": [
+     "04:00",
+     "16:00"
+    ],
+    "Tue": [
+     "10:00",
+     "22:00"
+    ],
+    "Wed": [
+     "04:00",
+     "16:00"
+    ],
+    "Thu": [
+     "10:00",
+     "22:00"
+    ],
+    "Fri": [
+     "04:00",
+     "16:00"
+    ],
+    "Sat": [
+     "10:00",
+     "22:00"
+    ],
+    "Sun": [
+     "04:00",
+     "16:00"
+    ]
+   },
+   "spawnZones": [
+    {
+     "zoneId": 11711,
+     "name": "Fang River"
+    },
+    {
+     "zoneId": 11713,
+     "name": "The Wolflands"
+    }
+   ],
+   "items": [
+    {
+     "itemId": 63200500,
+     "name": "Myun Hidaka Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200501,
+     "name": "Osphere Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200502,
+     "name": "Danika Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200503,
+     "name": "Arno Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200504,
+     "name": "Baskia Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200505,
+     "name": "Sylus Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200507,
+     "name": "Anke Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200508,
+     "name": "Piela Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200509,
+     "name": "Wilhelm Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200511,
+     "name": "Hanun Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200512,
+     "name": "Marinna Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200506,
+     "name": "Rowen Zenlord Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200510,
+     "name": "Revellos Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 70501013,
+     "name": "Warm Earmuffs",
+     "grade": 4,
+     "category": "rapport",
+     "icon": "use_10_110"
+    },
+    {
+     "itemId": 70500065,
+     "name": "Wolf Fang Necklace",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_10_107"
+    },
+    {
+     "itemId": 70500066,
+     "name": "Enya Balm",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_10_108"
+    },
+    {
+     "itemId": 70500067,
+     "name": "Prime Beef Jerky",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_10_109"
+    },
+    {
+     "itemId": 78135237,
+     "name": "Wolflands",
+     "grade": 4,
+     "category": "other",
+     "icon": "townmusic_93"
+    },
+    {
+     "itemId": 78135289,
+     "name": "Eliyabeck Under Attack",
+     "grade": 4,
+     "category": "other",
+     "icon": "townmusic_99"
+    }
+   ]
+  },
+  "70017": {
+   "npcId": 80215,
+   "name": "Flanos",
+   "continent": "Elgacia",
+   "schedule": {
+    "Mon": [
+     "04:00",
+     "16:00"
+    ],
+    "Tue": [
+     "10:00",
+     "22:00"
+    ],
+    "Wed": [
+     "04:00",
+     "16:00"
+    ],
+    "Thu": [
+     "10:00",
+     "22:00"
+    ],
+    "Fri": [
+     "04:00",
+     "16:00"
+    ],
+    "Sat": [
+     "10:00",
+     "22:00"
+    ],
+    "Sun": [
+     "04:00",
+     "16:00"
+    ]
+   },
+   "spawnZones": [
+    {
+     "zoneId": 10511,
+     "name": "Hestera Garden"
+    },
+    {
+     "zoneId": 10512,
+     "name": "Mount Phylantos"
+    }
+   ],
+   "items": [
+    {
+     "itemId": 63200613,
+     "name": "Vairgrys Card",
+     "grade": 4,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200014,
+     "name": "Beatrice Card",
+     "grade": 4,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200600,
+     "name": "Lauriel Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200612,
+     "name": "Ark of Eternity Kayangel Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200081,
+     "name": "Alaric Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200601,
+     "name": "Azakiel Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200602,
+     "name": "Belomet Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200603,
+     "name": "Diogenes Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200604,
+     "name": "Dyna Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200605,
+     "name": "Prunya Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200606,
+     "name": "Tienis Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200607,
+     "name": "Euclid Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200608,
+     "name": "Kirke Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200609,
+     "name": "Sky Whale Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200610,
+     "name": "Great Celestial Serpent Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200611,
+     "name": "Cahni Card",
+     "grade": 0,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 70501014,
+     "name": "Lucky Starflower",
+     "grade": 4,
+     "category": "rapport",
+     "icon": "use_10_161"
+    },
+    {
+     "itemId": 70500068,
+     "name": "Light-infused Wine",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_10_158"
+    },
+    {
+     "itemId": 70500069,
+     "name": "Great Celestial Serpent Skin",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_10_159"
+    },
+    {
+     "itemId": 70500070,
+     "name": "Credoff's Glass Magnifier",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_10_160"
+    },
+    {
+     "itemId": 6836014,
+     "name": "Secret Pouch: Scented Pouch",
+     "grade": 3,
+     "category": "other",
+     "icon": "lifelevel_01_240"
+    },
+    {
+     "itemId": 6836018,
+     "name": "Secret Pouch: Shiny Pouch",
+     "grade": 3,
+     "category": "other",
+     "icon": "lifelevel_01_243"
+    },
+    {
+     "itemId": 78135316,
+     "name": "Ereonnor",
+     "grade": 4,
+     "category": "other",
+     "icon": "townmusic_113"
+    },
+    {
+     "itemId": 78135310,
+     "name": "Great Temple",
+     "grade": 4,
+     "category": "other",
+     "icon": "townmusic_107"
+    }
+   ]
+  },
+  "70018": {
+   "npcId": 47432,
+   "name": "Pedro",
+   "continent": "Pleccia",
+   "schedule": {
+    "Mon": [
+     "04:00",
+     "16:00"
+    ],
+    "Tue": [
+     "04:00",
+     "16:00"
+    ],
+    "Wed": [
+     "04:00",
+     "16:00"
+    ],
+    "Thu": [
+     "04:00",
+     "16:00"
+    ],
+    "Fri": [
+     "10:00",
+     "22:00"
+    ],
+    "Sat": [
+     "10:00",
+     "22:00"
+    ],
+    "Sun": [
+     "10:00",
+     "22:00"
+    ]
+   },
+   "spawnZones": [
+    {
+     "zoneId": 11811,
+     "name": "Prehilia Prairie"
+    }
+   ],
+   "items": [
+    {
+     "itemId": 63200700,
+     "name": "Young Armen Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200701,
+     "name": "Claudia Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200702,
+     "name": "Alfonso Vediche Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200703,
+     "name": "Zakra Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200704,
+     "name": "Bishop Antonio Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200705,
+     "name": "Rosaline Vediche Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 70501009,
+     "name": "Festival of Fire and Ice",
+     "grade": 4,
+     "category": "rapport",
+     "icon": "all_quest_01_85"
+    },
+    {
+     "itemId": 70500053,
+     "name": "Colorful Claw Toy",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "all_quest_02_17"
+    },
+    {
+     "itemId": 70500052,
+     "name": "Mysterious Mouth",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "all_quest_02_21"
+    },
+    {
+     "itemId": 70500043,
+     "name": "Educational Chart",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "all_quest_01_51"
+    },
+    {
+     "itemId": 60001401,
+     "name": "Artist's Pride - Masterpiece Carrier",
+     "grade": 4,
+     "category": "other",
+     "icon": "use_11_63"
+    }
+   ]
+  },
+  "70019": {
+   "npcId": 45964,
+   "name": "Gudis",
+   "continent": "Voldis",
+   "schedule": {
+    "Mon": [
+     "10:00",
+     "22:00"
+    ],
+    "Tue": [
+     "04:00",
+     "16:00"
+    ],
+    "Wed": [
+     "10:00",
+     "22:00"
+    ],
+    "Thu": [
+     "10:00",
+     "22:00"
+    ],
+    "Fri": [
+     "10:00",
+     "22:00"
+    ],
+    "Sat": [
+     "04:00",
+     "16:00"
+    ],
+    "Sun": [
+     "04:00",
+     "16:00"
+    ]
+   },
+   "spawnZones": [
+    {
+     "zoneId": 11211,
+     "name": "Great Rainforest"
+    }
+   ],
+   "items": [
+    {
+     "itemId": 63200800,
+     "name": "Varkan Card",
+     "grade": 4,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200801,
+     "name": "Zeherade Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200803,
+     "name": "Behemoth Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200807,
+     "name": "Lazaram Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200808,
+     "name": "Rakathus Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200811,
+     "name": "Kaltaya Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200812,
+     "name": "Firehorn Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200802,
+     "name": "Mariu Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200804,
+     "name": "Isaac Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200805,
+     "name": "Marega Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200806,
+     "name": "Kalinar Neria Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200809,
+     "name": "Verad Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200810,
+     "name": "Nilai Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 70501015,
+     "name": "Voldisian Stone",
+     "grade": 4,
+     "category": "rapport",
+     "icon": "use_11_135"
+    },
+    {
+     "itemId": 70500071,
+     "name": "Mysterious Tail",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_11_138"
+    },
+    {
+     "itemId": 70500072,
+     "name": "Kuriguri Potion",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_11_137"
+    },
+    {
+     "itemId": 70500073,
+     "name": "Whispering Whispy",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_11_136"
+    },
+    {
+     "itemId": 922505,
+     "name": "First Voldisian Soup Base Clue",
+     "grade": 2,
+     "category": "cooking",
+     "icon": "use_11_130"
+    },
+    {
+     "itemId": 922506,
+     "name": "Second Voldisian Soup Base Clue",
+     "grade": 3,
+     "category": "cooking",
+     "icon": "use_11_130"
+    },
+    {
+     "itemId": 922507,
+     "name": "Squid",
+     "grade": 4,
+     "category": "other",
+     "icon": "use_11_127"
+    },
+    {
+     "itemId": 6836020,
+     "name": "Secret Pouch: Pouch Seeping\nWith Magick",
+     "grade": 3,
+     "category": "other",
+     "icon": "lifelevel_01_253"
+    },
+    {
+     "itemId": 99091,
+     "name": "Rainbow Bait",
+     "grade": 9,
+     "category": "other",
+     "icon": "all_quest_05_47"
+    },
+    {
+     "itemId": 6836032,
+     "name": "Rainbow Essence",
+     "grade": 3,
+     "category": "other",
+     "icon": "lifelevel_02_8"
+    },
+    {
+     "itemId": 78135363,
+     "name": "Great Rainforest",
+     "grade": 4,
+     "category": "other",
+     "icon": "townmusic_152"
+    },
+    {
+     "itemId": 78135364,
+     "name": "Sage's Tower",
+     "grade": 4,
+     "category": "other",
+     "icon": "townmusic_153"
+    }
+   ]
+  },
+  "70020": {
+   "npcId": 47525,
+   "name": "Donia",
+   "continent": "South Kurzan",
+   "schedule": {
+    "Mon": [
+     "04:00",
+     "16:00"
+    ],
+    "Tue": [
+     "04:00",
+     "16:00"
+    ],
+    "Wed": [
+     "04:00",
+     "16:00"
+    ],
+    "Thu": [
+     "04:00",
+     "16:00"
+    ],
+    "Fri": [
+     "10:00",
+     "22:00"
+    ],
+    "Sat": [
+     "10:00",
+     "22:00"
+    ],
+    "Sun": [
+     "10:00",
+     "22:00"
+    ]
+   },
+   "spawnZones": [
+    {
+     "zoneId": 11911,
+     "name": "Vesper, the Cursed Land"
+    }
+   ],
+   "items": [
+    {
+     "itemId": 63200905,
+     "name": "Narkiel Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200900,
+     "name": "Gemet Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200901,
+     "name": "Nefer Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200902,
+     "name": "Pehta Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63200903,
+     "name": "Kami Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 70501016,
+     "name": "Undying Flame",
+     "grade": 4,
+     "category": "rapport",
+     "icon": "use_12_2"
+    },
+    {
+     "itemId": 70500074,
+     "name": "Press-Grilled Sulfur Mushroom",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_12_3"
+    },
+    {
+     "itemId": 70500075,
+     "name": "Tuketooth Whale Oil",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_12_4"
+    },
+    {
+     "itemId": 70500076,
+     "name": "Obsidian Mirror",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_12_5"
+    },
+    {
+     "itemId": 78135416,
+     "name": "Elnead",
+     "grade": 4,
+     "category": "other",
+     "icon": "townmusic_197"
+    },
+    {
+     "itemId": 78135418,
+     "name": "Vesper, the Cursed Land",
+     "grade": 4,
+     "category": "other",
+     "icon": "townmusic_198"
+    },
+    {
+     "itemId": 6836038,
+     "name": "Copper Ring",
+     "grade": 2,
+     "category": "other",
+     "icon": "lifelevel_02_23"
+    },
+    {
+     "itemId": 6836040,
+     "name": "Vine Woven Tiara",
+     "grade": 2,
+     "category": "other",
+     "icon": "lifelevel_02_21"
+    },
+    {
+     "itemId": 6836044,
+     "name": "Secret Pouch: Sooty Pouch",
+     "grade": 3,
+     "category": "other",
+     "icon": "lifelevel_02_13"
+    },
+    {
+     "itemId": 921311,
+     "name": "Simple Purifier",
+     "grade": 2,
+     "category": "other",
+     "icon": "use_1_175"
+    },
+    {
+     "itemId": 921312,
+     "name": "Quality Purifier",
+     "grade": 3,
+     "category": "other",
+     "icon": "use_1_175"
+    },
+    {
+     "itemId": 921313,
+     "name": "Military Purifier",
+     "grade": 4,
+     "category": "other",
+     "icon": "use_1_175"
+    }
+   ]
+  },
+  "70021": {
+   "npcId": 49101,
+   "name": "Colvin",
+   "continent": "North Kurzan",
+   "schedule": {
+    "Mon": [
+     "04:00",
+     "16:00"
+    ],
+    "Tue": [
+     "10:00",
+     "22:00"
+    ],
+    "Wed": [
+     "04:00",
+     "16:00"
+    ],
+    "Thu": [
+     "10:00",
+     "22:00"
+    ],
+    "Fri": [
+     "04:00",
+     "16:00"
+    ],
+    "Sat": [
+     "10:00",
+     "22:00"
+    ],
+    "Sun": [
+     "04:00",
+     "16:00"
+    ]
+   },
+   "spawnZones": [
+    {
+     "zoneId": 12011,
+     "name": "Abidos Garrison"
+    },
+    {
+     "zoneId": 12012,
+     "name": "Seuht Valley"
+    }
+   ],
+   "items": [
+    {
+     "itemId": 63200012,
+     "name": "Thaemine Card",
+     "grade": 4,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63201029,
+     "name": "Ren Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63201037,
+     "name": "Tamut Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63201038,
+     "name": "Agris Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63201039,
+     "name": "Alcaone Card",
+     "grade": 1,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 70501017,
+     "name": "Broken Clay Doll",
+     "grade": 4,
+     "category": "rapport",
+     "icon": "use_12_126"
+    },
+    {
+     "itemId": 70500077,
+     "name": "Combat Rations",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_12_123"
+    },
+    {
+     "itemId": 70500078,
+     "name": "Round Tree Tea",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_12_124"
+    },
+    {
+     "itemId": 70500079,
+     "name": "Assar Mask",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_12_125"
+    },
+    {
+     "itemId": 6836058,
+     "name": "Fragmented Metal Shard",
+     "grade": 2,
+     "category": "other",
+     "icon": "lifelevel_02_44"
+    },
+    {
+     "itemId": 922609,
+     "name": "Suspicious Map",
+     "grade": 3,
+     "category": "other",
+     "icon": "use_12_168"
+    },
+    {
+     "itemId": 6836052,
+     "name": "Secret Pouch: Black Bait Pouch",
+     "grade": 3,
+     "category": "other",
+     "icon": "lifelevel_02_38"
+    },
+    {
+     "itemId": 78135435,
+     "name": "Abidos Garrison",
+     "grade": 4,
+     "category": "other",
+     "icon": "townmusic_215"
+    }
+   ]
+  },
+  "70023": {
+   "npcId": 27584,
+   "name": "Zama",
+   "continent": "South Rimeria",
+   "schedule": {
+    "Mon": [
+     "04:00",
+     "16:00"
+    ],
+    "Tue": [
+     "10:00",
+     "22:00"
+    ],
+    "Wed": [
+     "04:00",
+     "16:00"
+    ],
+    "Thu": [
+     "10:00",
+     "22:00"
+    ],
+    "Fri": [
+     "04:00",
+     "16:00"
+    ],
+    "Sat": [
+     "10:00",
+     "22:00"
+    ],
+    "Sun": [
+     "04:00",
+     "16:00"
+    ]
+   },
+   "spawnZones": [
+    {
+     "zoneId": 11511,
+     "name": "Yan's Path"
+    }
+   ],
+   "items": [
+    {
+     "itemId": 63201100,
+     "name": "Yonfay Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63201101,
+     "name": "Heanu Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63201106,
+     "name": "Pahu Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63201107,
+     "name": "Yaruz Card",
+     "grade": 3,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63201102,
+     "name": "Ghin Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63201103,
+     "name": "Tarakolum Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 63201104,
+     "name": "Lynn Card",
+     "grade": 2,
+     "category": "cards",
+     "icon": "use_2_13"
+    },
+    {
+     "itemId": 70501018,
+     "name": "Glass Butterfly",
+     "grade": 4,
+     "category": "rapport",
+     "icon": "use_12_233"
+    },
+    {
+     "itemId": 70500080,
+     "name": "Eerie Teapot",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_12_234"
+    },
+    {
+     "itemId": 70500081,
+     "name": "Weather Box",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_12_235"
+    },
+    {
+     "itemId": 70500082,
+     "name": "Illusion Ink",
+     "grade": 3,
+     "category": "rapport",
+     "icon": "use_12_236"
+    },
+    {
+     "itemId": 6836065,
+     "name": "Flour",
+     "grade": 2,
+     "category": "other",
+     "icon": "lifelevel_02_79"
+    },
+    {
+     "itemId": 6836073,
+     "name": "Secret Pouch: Secret Pouch",
+     "grade": 3,
+     "category": "other",
+     "icon": "lifelevel_02_87"
+    },
+    {
+     "itemId": 6836078,
+     "name": "Secret Pouch: Ruddy Pouch",
+     "grade": 3,
+     "category": "other",
+     "icon": "lifelevel_02_92"
+    },
+    {
+     "itemId": 922107,
+     "name": "Faded Golden Apple",
+     "grade": 3,
+     "category": "cooking",
+     "icon": "use_13_10"
+    },
+    {
+     "itemId": 922108,
+     "name": "Curiously Lightweight Faded Golden Apple",
+     "grade": 3,
+     "category": "cooking",
+     "icon": "use_13_10"
+    },
+    {
+     "itemId": 78135471,
+     "name": "Yan's Path",
+     "grade": 4,
+     "category": "other",
+     "icon": "townmusic_246"
+    },
+    {
+     "itemId": 78135472,
+     "name": "Nukman Valley",
+     "grade": 4,
+     "category": "other",
+     "icon": "townmusic_247"
+    }
+   ]
   }
-]
+ }
+}

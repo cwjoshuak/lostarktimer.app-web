@@ -108,6 +108,14 @@ test.describe('merchants page', () => {
     await expect(page.getByText(/crowdsource/i)).toBeVisible()
   })
 
+  test('lists every wandering merchant from the game data', async ({ page }) => {
+    await page.goto('/merchants')
+    // 22 merchants, including the continents the old hand-kept list lacked.
+    await expect(page.getByText(/^Zama/)).toBeVisible()
+    await expect(page.getByText(/^Colvin/)).toBeVisible()
+    await expect(page.locator('tbody td .rounded-lg')).toHaveCount(22)
+  })
+
   test('settings modal opens', async ({ page }) => {
     await page.goto('/merchants')
     await page.getByRole('button', { name: 'Open merchant settings' }).click()

@@ -8,6 +8,11 @@
   "cooking": "Cooking",
   "vote": "Vote",
   "server-note-text": "NOTE: TIMES SHOWN CURRENTLY ARE IN <strong>{{timeType}}</strong>.",
+  "data-source": "Data from the game client",
+  "extracted": "extracted",
+  "active-now": "On the map now",
+  "next-slot": "Next spawn",
+  "other": "Other",
 
   "locations": {
     "Rethramis": "Rethramis",

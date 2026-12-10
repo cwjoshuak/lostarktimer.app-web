@@ -89,8 +89,8 @@ export const generateTimestampStrings = (
   // timeDiff: number,
   idx: number
 ) => {
-  let eventTimes =
-    (event as WanderingMerchant).schedule || (event as GameEvent).times
+  // Only game events render time chips; merchants have their own card.
+  const eventTimes = event instanceof GameEvent ? event.times : []
   let diff = interval.start!.diff(serverTime).valueOf()
   let inProgress =
     interval.start!.diff(serverTime).toMillis() < 0 &&

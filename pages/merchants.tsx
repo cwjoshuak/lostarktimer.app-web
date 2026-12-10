@@ -1,15 +1,13 @@
 import type { NextPage } from 'next'
 import Head from 'next/head'
-import React, { useState, useRef, useEffect } from 'react'
-import merchantSchedules from '../data/merchantSchedules.json'
-const saintbotImage = '/images/saint-bot.png'
-import { DateTime, Interval } from 'luxon'
+import React, { useState, useRef, useEffect, useMemo } from 'react'
+import { DateTime } from 'luxon'
 import useLocalStorage from '../util/useLocalStorage'
 import regions from '../data/regions.json'
-import merchantsData from '../data/merchants.json'
+import merchantsFile from '../data/merchants.json'
 import { createTableData } from '../util/createTableData'
-import WanderingMerchant from '../common/WanderingMerchant'
-import { MerchantAPIData, RegionKey, ServerKey } from '../util/types/types'
+import WanderingMerchant, { MerchantRecord } from '../common/WanderingMerchant'
+import { RegionKey, ServerKey } from '../util/types/types'
 import { RegionTimeZoneMapping, resolveRegion } from '../util/static'
 import { IconSettings } from '@tabler/icons-react'
 import MerchantConfigModal from '../components/modals/MerchantConfigModal'
@@ -25,11 +23,12 @@ import {
   SelectValue,
 } from '@/components/ui/select'
 
-interface Merchant {
-  location: string
-  item: string
-  name: string
-}
+// Generated from the game client by lostark-timers-scraper; see ADR 0020.
+const merchantRecords = merchantsFile.merchants as unknown as Record<
+  string,
+  MerchantRecord
+>
+const extractedAt = DateTime.fromISO(merchantsFile.extractedAt)
 
 const Merchants: NextPage = (props) => {
   const { t } = useTranslation('merchants')
@@ -55,7 +54,14 @@ const Merchants: NextPage = (props) => {
   }, [darkMode])
 
   const [currDate, setCurrDate] = useState<DateTime>(DateTime.now())
-  const [regionTZ, setRegionTZ] = useLocalStorage<string>('regionTZ', 'UTC-7')
+  // Derived from the region, not read back from localStorage: the old
+  // stored value could be a legacy fixed offset like 'UTC-7' (ADR 0008).
+  const regionTZ = RegionTimeZoneMapping[resolveRegion(regionTZName)]
+  // Still written so /alarms, which reads this key, stays in sync.
+  const [, setRegionTZ] = useLocalStorage<string>(
+    'regionTZ',
+    RegionTimeZoneMapping['NA East']
+  )
 
   const [serverTime, setServerTime] = useState<DateTime>(
     currDate.setZone(regionTZ)
@@ -68,7 +74,6 @@ const Merchants: NextPage = (props) => {
     'view24HrTime',
     false
   )
-  const [mSchedules, setMSchedules] = useState<{ [k: string]: Interval[] }>({})
 
   useEffect(() => {
     const timer = setInterval(() => {
@@ -84,89 +89,46 @@ const Merchants: NextPage = (props) => {
   useEffect(() => {
     if (regionTZ) setServerTime(DateTime.now().setZone(regionTZ))
   }, [regionTZName, regionTZ])
-  // The live merchant websocket (wss://ws.lostarktimer.app) is parked
-  // pending the crowdsourced-vote rebuild — see the WIP banner above.
-  // Keep the API-data plumbing intact so reactivating it later is just
-  // restoring the socket effect.
-  const [merchantAPIData] = useState<{ [key: string]: MerchantAPIData }>({})
   const [merchantTableData, setMerchantTableData] = useState<
     Array<React.JSX.Element>
   >([])
   const [configOpen, setConfigOpen] = useState(false)
 
-  const [wanderingMerchants, setWanderingMerchants] = useState<
-    WanderingMerchant[]
-  >([])
-  const [dataLastRefreshed] = useState(currDate)
+  const wanderingMerchants = useMemo(
+    () =>
+      Object.entries(merchantRecords).map(
+        ([id, record]) => new WanderingMerchant(id, record)
+      ),
+    []
+  )
 
   useEffect(() => {
-    if (regionTZName) {
-      let servers = regions[regionTZName]
-      if (!servers.includes(selectedServer || ''))
-        setSelectedServer(servers[0] as ServerKey)
-      let newMSchedules: { [key: string]: Interval[] } = {}
-      Object.entries(merchantSchedules).forEach(([key, val]) => {
-        newMSchedules[key] = val.map(({ h, m }) => {
-          let start = DateTime.fromObject(
-            { hour: h, minute: m },
-            { zone: regionTZ }
-          )
-          return Interval.fromDateTimes(start, start.plus({ minutes: 25 }))
-        })
-        let dayPlusOne = DateTime.fromObject(
-          { hour: val[0].h, minute: val[0].m },
-          { zone: regionTZ }
-        ).plus({ days: 1 })
-        newMSchedules[key].push(
-          Interval.fromDateTimes(dayPlusOne, dayPlusOne.plus({ minutes: 25 }))
-        )
-      })
-      setMSchedules(newMSchedules)
-      setWanderingMerchants(
-        Object.values(merchantsData).map(
-          (m) =>
-            new WanderingMerchant(
-              m.name,
-              m.items,
-              m.continent,
-              m.schedule,
-              m.locations as {},
-              newMSchedules[String(m.schedule)]
-            )
-        )
-      )
-    }
+    if (!regionTZName) return
+    const servers = regions[resolveRegion(regionTZName)]
+    if (!servers.includes(selectedServer || ''))
+      setSelectedServer(servers[0] as ServerKey)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [regionTZName])
+
+  // Re-sort and re-render once a minute, not every second: each card runs
+  // its own countdown timer.
+  const minuteKey = serverTime.toFormat('yyyy-MM-dd HH:mm')
   useEffect(() => {
-    let data = Object.values(merchantAPIData).filter(
-      (m) => m.server === selectedServer?.toLowerCase()
-    )
-    wanderingMerchants.forEach((wm) => {
-      let fm = data.find((m) => wm.name === m.name)
-      if (fm) wm.setSpawn(fm.location, fm.item, Number(fm._id))
-      else wm.unsetSpawn()
-    })
-
-    wanderingMerchants.sort((a, b) => {
-      let inProgA = a.inProgress(serverTime)
-      let inProgB = b.inProgress(serverTime)
-
-      if (inProgA && inProgB) return a.name.localeCompare(b.name)
-      else if (inProgA) return -1
-      else if (inProgB) return 1
-      // return a.name.localeCompare(b.name)
-      let aSpawn = a.nextSpawnTime(serverTime)?.start
-      let bSpawn = b.nextSpawnTime(serverTime)?.start
-      if (aSpawn && bSpawn) {
-        if (aSpawn.hour == bSpawn.hour) return a.name.localeCompare(b.name)
-        else return aSpawn.diff(bSpawn).toMillis()
-      }
-      return a.name.localeCompare(b.name)
+    const sorted = [...wanderingMerchants].sort((a, b) => {
+      const activeA = a.inProgress(serverTime)
+      const activeB = b.inProgress(serverTime)
+      if (activeA && activeB) return a.name.localeCompare(b.name)
+      if (activeA) return -1
+      if (activeB) return 1
+      const aSpawn = a.nextSpawnTime(serverTime)?.start?.toMillis() ?? Infinity
+      const bSpawn = b.nextSpawnTime(serverTime)?.start?.toMillis() ?? Infinity
+      if (aSpawn === bSpawn) return a.name.localeCompare(b.name)
+      return aSpawn - bSpawn
     })
 
     setMerchantTableData(
       createTableData({
-        events: wanderingMerchants,
+        events: sorted,
         serverTime: serverTime,
         currDate: currDate,
         viewLocalizedTime: viewLocalizedTime || false,
@@ -174,15 +136,30 @@ const Merchants: NextPage = (props) => {
         isGameEvent: false,
       })
     )
-  }, [
-    regionTZName,
-    view24HrTime,
-    viewLocalizedTime,
-    selectedServer,
-    wanderingMerchants,
-    merchantAPIData,
-    mSchedules,
-  ])
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [regionTZ, view24HrTime, viewLocalizedTime, wanderingMerchants, minuteKey])
+
+  // Who is up now, and who spawns at the next slot (all merchants share the
+  // same 04/10/16/22 slots, split by weekday pattern).
+  const activeNow = wanderingMerchants.filter((m) => m.inProgress(serverTime))
+  const nextSlotStart = wanderingMerchants
+    .map((m) => m.nextSpawnTime(serverTime)?.start)
+    .filter((d): d is DateTime => !!d)
+    .sort((a, b) => a.toMillis() - b.toMillis())[0]
+  const nextSlot = nextSlotStart
+    ? wanderingMerchants.filter(
+        (m) =>
+          m.nextSpawnTime(serverTime)?.start?.toMillis() ===
+          nextSlotStart.toMillis()
+      )
+    : []
+  const displayZone = viewLocalizedTime ? currDate.zone : serverTime.zone
+  const timeFormat = view24HrTime ? DateTime.TIME_24_SIMPLE : DateTime.TIME_SIMPLE
+  const listNames = (ms: WanderingMerchant[]) =>
+    ms
+      .map((m) => m.name)
+      .sort()
+      .join(', ')
   return (
     <>
       <Head>
@@ -197,10 +174,10 @@ const Merchants: NextPage = (props) => {
               Work in Progress
             </span>
             <p className="text-muted-foreground text-sm">
-              Wandering merchant tracking is being rebuilt around community
-              submissions. Soon you&apos;ll be able to vote a sighting up or
-              down to crowdsource accurate spawn data instead of relying on
-              the stale broadcast feed.
+              Schedules, spawn zones and stock now come straight from the
+              game client. Live sightings (which spawn point, which card) are
+              still coming: soon you&apos;ll be able to crowdsource them by
+              voting reports up or down.
             </p>
           </div>
 
@@ -310,100 +287,40 @@ const Merchants: NextPage = (props) => {
 
         <div className="mx-auto w-full max-w-[1800px] px-4 lg:pl-20 lg:pr-6">
           <div className="mb-3 flex flex-wrap items-center gap-3 text-sm">
-            <a
-              href="https://saint-bot.webflow.io/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-muted-foreground inline-flex items-center gap-2 hover:underline"
-            >
-              {t('data-by')} SaintBot
-              <img
-                src={saintbotImage}
-                alt=""
-                width={16}
-                height={16}
-                loading="lazy"
-                decoding="async"
-              />
-            </a>
-            <span className="text-muted-foreground">·</span>
-            <span
-              className="text-muted-foreground tabular-nums"
-              suppressHydrationWarning
-            >
-              {t('last-updated')}:{' '}
-              {isMounted.current
-                ? dataLastRefreshed.toLocaleString(
-                    view24HrTime
-                      ? DateTime.TIME_24_WITH_SECONDS
-                      : DateTime.TIME_WITH_SECONDS
-                  )
-                : ''}
+            <span className="text-muted-foreground">
+              {t('data-source', { defaultValue: 'Data from the game client' })}{' '}
+              · {t('extracted', { defaultValue: 'extracted' })}{' '}
+              {extractedAt.toLocaleString(DateTime.DATE_MED)}
             </span>
           </div>
 
-          <div className="mb-6 grid grid-cols-1 gap-3 md:grid-cols-3">
-            {[1, 2, 3].map((sched) => (
-              <div
-                key={`schedule-${sched}`}
-                className="bg-card rounded-lg border p-4 shadow-sm"
-              >
-                <p className="mb-2 text-sm font-semibold uppercase tracking-tight">
-                  Schedule {sched}
-                </p>
-                <div className="grid grid-cols-2 gap-3 text-xs">
-                  <ul className="text-muted-foreground space-y-0.5 font-mono tabular-nums">
-                    {mSchedules[sched] !== undefined &&
-                      mSchedules[sched]
-                        .slice(0, (mSchedules[sched].length - 1) / 2)
-                        .map((s) =>
-                          s.start!.setZone(
-                            viewLocalizedTime ? currDate.zone : serverTime.zone
-                          )
-                        )
-                        .sort((a, b) => a.hour - b.hour)
-                        .map((schedule) => (
-                          <li
-                            key={`merchant-schedule-${sched}-${schedule.toISO()}`}
-                          >
-                            {schedule
-                              .toLocaleString(DateTime.TIME_SIMPLE)
-                              .slice(0, -2)}
-                          </li>
-                        ))}
-                  </ul>
-                  <ul className="space-y-0.5">
-                    {sched === 1 && (
-                      <>
-                        <li>Lucas — {t('locations.Yudia')}</li>
-                        <li>Morris — {t('locations.East Luterra')}</li>
-                        <li>Mac — {t('locations.Anikka')}</li>
-                        <li>Jeffrey — {t('locations.Shushire')}</li>
-                        <li>Dorella — {t('locations.Feiton')}</li>
-                      </>
-                    )}
-                    {sched === 2 && (
-                      <>
-                        <li>Malone — {t('locations.West Luterra')}</li>
-                        <li>Burt — {t('locations.East Luterra')}</li>
-                        <li>Oliver — {t('locations.Tortoyk')}</li>
-                        <li>Nox — {t('locations.Arthetine')}</li>
-                        <li>Aricer — {t('locations.Rohendel')}</li>
-                        <li>Rayni — {t('locations.Punika')}</li>
-                      </>
-                    )}
-                    {sched === 3 && (
-                      <>
-                        <li>Ben — {t('locations.Rethramis')}</li>
-                        <li>Evan — {t('locations.South Vern')}</li>
-                        <li>Peter — {t('locations.North Vern')}</li>
-                        <li>Laitir — {t('locations.Yorn')}</li>
-                      </>
-                    )}
-                  </ul>
-                </div>
-              </div>
-            ))}
+          <div className="mb-6 grid grid-cols-1 gap-3 md:grid-cols-2">
+            <div className="bg-card rounded-lg border p-4 shadow-sm">
+              <p className="mb-2 text-sm font-semibold uppercase tracking-tight">
+                {t('active-now', { defaultValue: 'On the map now' })}
+              </p>
+              <p className="text-sm">
+                {isMounted.current && activeNow.length > 0
+                  ? listNames(activeNow)
+                  : '—'}
+              </p>
+            </div>
+            <div className="bg-card rounded-lg border p-4 shadow-sm">
+              <p className="mb-2 text-sm font-semibold uppercase tracking-tight">
+                {t('next-slot', { defaultValue: 'Next spawn' })}
+                {isMounted.current && nextSlotStart && (
+                  <span
+                    className="text-muted-foreground ml-2 font-mono font-normal tabular-nums"
+                    suppressHydrationWarning
+                  >
+                    {nextSlotStart.setZone(displayZone).toLocaleString(timeFormat)}
+                  </span>
+                )}
+              </p>
+              <p className="text-sm">
+                {(isMounted.current && listNames(nextSlot)) || '—'}
+              </p>
+            </div>
           </div>
 
           <table className="w-full">
