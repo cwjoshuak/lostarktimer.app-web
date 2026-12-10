@@ -54,8 +54,8 @@ data/
   msgs.json                event-type label/icon
   days/                    GENERATED, per-day chunks of data.json (gitignored)
   regions.json             region → server[] (current 2024 topology)
-  itemMapping.json, itemRarity.json, merchants.json, merchantSchedules.json
-  └─ merchant-only static data; loaded by /merchants
+  merchants.json            GENERATED from the game client (see ADR 0020); don't hand-edit
+  merchantLocationImages.json  zone name → imgur spawn screenshots (hand-kept)
 scripts/
   build-day-data.mjs       prebuild pass that splits data.json → data/days/
 public/
@@ -151,12 +151,14 @@ updates too. The pipeline lives outside this repo. See
 
 ## What the merchants page is doing
 
-Parked. The `wss://ws.lostarktimer.app` socket was disconnected in
-this rewrite — there's no live data. The page renders a "Work in
-Progress" banner explaining the upcoming crowdsourced-vote model.
-`socket.io-client` is uninstalled. Static merchant data
-(`data/merchants.json`, `data/merchantSchedules.json`) still feeds
-the schedule reference cards.
+Schedules, spawn zones and stock come from `data/merchants.json`,
+generated from the game client by `lostark-timers-scraper`
+(`python -m clientdata extract|build|crosscheck`; copy
+`data/client/merchants.json` here after a game patch). Each spawn lasts
+5h30m; `common/WanderingMerchant.ts` builds windows from yesterday on
+so late spawns carry past midnight. There's still no live data (which
+spawn point / card), so the "Work in Progress" banner stays until
+crowdsourced sightings land. See ADR 0020 (and 0011 for history).
 
 ## Related repos
 

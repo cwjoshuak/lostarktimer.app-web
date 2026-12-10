@@ -1,6 +1,6 @@
 # 0011: Park `/merchants` behind a WIP banner; disconnect the websocket
 
-**Status:** Accepted
+**Status:** Partially superseded by ADR 0020 (static data now comes from the game client)
 **Date:** 2026-05-06
 
 ## Context

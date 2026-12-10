@@ -11,7 +11,7 @@ Timers for Lost Ark bosses, islands, events, wandering merchants and more!
 ## Features
 
 - Event Timers (Islands, Bosses, Special Events)
-- Wandering Merchants (powered by [Saintbot](http://saint-bot.webflow.io))
+- Wandering Merchants (schedules and stock from the game client)
 - 6 Alert Sounds
 - Ability to disable alarms (once, 12 hours, until reset, or "permanently" [currently 3 weeks])
 - Ability to hide disabled alarms
@@ -38,7 +38,7 @@ $ npm run dev
 ```
 
 Note:
-The merchants feature will not work in development until I figure out how to mock a websocket server with running data for development.
+The merchants page reads bundled data (`data/merchants.json`), so it works in development as-is.
 
 ### Libraries
 

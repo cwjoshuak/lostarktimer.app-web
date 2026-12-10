@@ -26,6 +26,7 @@ than re-deriving it.
 17. [Analytics and observability stack](0017-analytics-and-observability.md) — Cloudflare Insights + Umami + Sentry, all VERCEL_ENV-strict
 18. [Force jsdom's `localStorage` onto `globalThis` in `vitest.setup.ts`](0018-vitest-jsdom-storage-shadow.md) — Node 22+ builtin shadows jsdom's
 19. [Weekly data PRs auto-merge after CI](0019-data-prs-auto-merge.md) — one rolling branch, validated data, merged on green
+20. [Merchant schedules and stock come from the game client](0020-merchant-data-from-game-client.md) — generated `merchants.json`, 5h30m windows, still off `/alarms`
 
 ## Status conventions
 
