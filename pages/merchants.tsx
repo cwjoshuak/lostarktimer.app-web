@@ -8,7 +8,11 @@ import merchantsFile from '../data/merchants.json'
 import { createTableData } from '../util/createTableData'
 import WanderingMerchant, { MerchantRecord } from '../common/WanderingMerchant'
 import { RegionKey, ServerKey } from '../util/types/types'
-import { RegionTimeZoneMapping, resolveRegion } from '../util/static'
+import {
+  RegionTimeZoneMapping,
+  resolveRegion,
+  resolveServer,
+} from '../util/static'
 import { IconSettings } from '@tabler/icons-react'
 import MerchantConfigModal from '../components/modals/MerchantConfigModal'
 import { useTranslation } from 'react-i18next'
@@ -34,11 +38,11 @@ const Merchants: NextPage = (props) => {
   const { t } = useTranslation('merchants')
   const [regionTZName, setRegionTZName] = useLocalStorage<RegionKey>(
     'regionTZName',
-    'NA East'
+    'North America'
   )
   const [selectedServer, setSelectedServer] = useLocalStorage<ServerKey>(
     'merchantServer',
-    'Shandi'
+    resolveServer('North America', undefined)
   )
   const isMounted = useRef(false);
   const defaultTheme = (): boolean => {
@@ -60,7 +64,7 @@ const Merchants: NextPage = (props) => {
   // Still written so /alarms, which reads this key, stays in sync.
   const [, setRegionTZ] = useLocalStorage<string>(
     'regionTZ',
-    RegionTimeZoneMapping['NA East']
+    RegionTimeZoneMapping['North America']
   )
 
   const [serverTime, setServerTime] = useState<DateTime>(
@@ -104,9 +108,9 @@ const Merchants: NextPage = (props) => {
 
   useEffect(() => {
     if (!regionTZName) return
-    const servers = regions[resolveRegion(regionTZName)]
-    if (!servers.includes(selectedServer || ''))
-      setSelectedServer(servers[0] as ServerKey)
+    // Also migrates servers merged away in 2026 to where they went.
+    const server = resolveServer(resolveRegion(regionTZName), selectedServer)
+    if (server !== selectedServer) setSelectedServer(server)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [regionTZName])
 
@@ -227,7 +231,7 @@ const Merchants: NextPage = (props) => {
                       <SelectValue />
                     </SelectTrigger>
                     <SelectContent>
-                      {regions[regionTZName as RegionKey].map((server) => (
+                      {regions[resolveRegion(regionTZName)].map((server) => (
                         <SelectItem key={server} value={server}>
                           {server}
                         </SelectItem>

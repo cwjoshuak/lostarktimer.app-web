@@ -40,22 +40,36 @@ test.describe('alarms page', () => {
 
   test('region select switches persisted region', async ({ page }) => {
     await page.goto('/alarms')
-    // The page initialises regionTZName to 'NA East' on first visit.
-    await expect(page.getByText('NA East (America/New_York)')).toBeVisible()
+    // The page initialises regionTZName to 'North America' on first visit.
+    await expect(
+      page.getByText('North America (America/New_York)')
+    ).toBeVisible()
 
     // Open the region trigger and pick a different option.
-    await page.getByText('NA East (America/New_York)').click()
-    await page.getByRole('option', { name: /NA West/ }).click()
-    await expect(
-      page.getByText('NA West (America/Los_Angeles)')
-    ).toBeVisible()
+    await page.getByText('North America (America/New_York)').click()
+    await page.getByRole('option', { name: /EU Central/ }).click()
+    await expect(page.getByText('EU Central (Europe/Warsaw)')).toBeVisible()
 
     // Reload — selection should survive once the hook hydrates from
     // localStorage. Poll on the visible label rather than asserting
     // immediately because the hook reads inside useEffect.
     await page.reload()
+    await expect(page.getByText('EU Central (Europe/Warsaw)')).toBeVisible({
+      timeout: 5000,
+    })
+  })
+
+  test('a stored NA West region migrates to North America', async ({
+    page,
+  }) => {
+    // Pre-October-2025 visitors have NA West + Los Angeles time saved.
+    await page.addInitScript(() => {
+      localStorage.setItem('regionTZName', JSON.stringify('NA West'))
+      localStorage.setItem('regionTZ', JSON.stringify('America/Los_Angeles'))
+    })
+    await page.goto('/alarms')
     await expect(
-      page.getByText('NA West (America/Los_Angeles)')
+      page.getByText('North America (America/New_York)')
     ).toBeVisible({ timeout: 5000 })
   })
 

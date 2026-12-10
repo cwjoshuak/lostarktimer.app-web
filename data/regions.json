@@ -1,20 +1,11 @@
 {
-  "NA East": [
-    "Balthorr",
+  "North America": [
     "Inanna",
-    "Luterra",
-    "Nineveh",
+    "Thaemine",
     "Vairgrys"
-  ],
-  "NA West": [
-    "Brelshaza",
-    "Thaemine"
   ],
   "EU Central": [
     "Arcturus",
-    "Elpon",
-    "Gienah",
-    "Ortuus",
-    "Ratik"
+    "Elpon"
   ]
 }

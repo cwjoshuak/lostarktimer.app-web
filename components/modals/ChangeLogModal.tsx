@@ -56,6 +56,13 @@ const ChangeLogModal = ({ open, onOpenChange }: Props) => {
             </div>
 
             <Entry
+              date="12/2026"
+              items={[
+                'Wandering Merchants: schedules, spawn zones and stock now come from the game client, for all 22 merchants.',
+                'Regions updated for the October 2025 NA merge and the 2026 server merges: North America (Inanna, Thaemine, Vairgrys) and EU Central (Arcturus, Elpon).',
+              ]}
+            />
+            <Entry
               date="5/2026"
               items={[
                 'Site rebuilt on a modern stack and redesigned end-to-end.',

@@ -107,13 +107,17 @@ const Alarms: NextPage = () => {
   const { t } = useTranslation('events')
   const [currDate, setCurrDate] = useState<DateTime>(DateTime.now())
 
-  const [regionTZ, setRegionTZ] = useLocalStorage<string>(
-    'regionTZ',
-    RegionTimeZoneMapping['NA East']
-  )
   const [regionTZName, setRegionTZName] = useLocalStorage<RegionKey>(
     'regionTZName',
-    'NA East'
+    'North America'
+  )
+  // Derived from the region rather than read back from storage: a former
+  // NA West user still has 'America/Los_Angeles' saved, but those worlds
+  // moved to NA East timing in the October 2025 region merge.
+  const regionTZ = RegionTimeZoneMapping[resolveRegion(regionTZName)]
+  const [, setRegionTZ] = useLocalStorage<string>(
+    'regionTZ',
+    RegionTimeZoneMapping['North America']
   )
   const isMounted = useRef(false)
   const defaultTheme = (): boolean => {
