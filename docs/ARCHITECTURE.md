@@ -138,15 +138,16 @@ clicks anywhere on the row toggle the input.
 
 ## Region/server topology
 
-Three regions post-2024 server merges, sourced from
-[Xeio/WanderLost](https://github.com/Xeio/WanderLost):
+Two regions after the October 2025 NA region merge and the Aug–Sep 2026
+server merges, from the official playlostark.com posts (ADR 0021):
 
 | Display name | IANA timezone           | Servers                                       |
 |--------------|-------------------------|-----------------------------------------------|
-| NA East      | `America/New_York`      | Balthorr, Inanna, Luterra, Nineveh, Vairgrys  |
-| NA West      | `America/Los_Angeles`   | Brelshaza, Thaemine                           |
-| EU Central   | `Europe/Warsaw`         | Arcturus, Elpon, Gienah, Ortuus, Ratik        |
+| North America | `America/New_York`     | Inanna, Thaemine, Vairgrys                    |
+| EU Central    | `Europe/Warsaw`        | Arcturus, Elpon                               |
 
 `util/static.ts` `resolveRegion(stored)` migrates legacy localStorage
-values (`US East`, `US West`, `EU West`, `South America`) to the
-closest live region so returning users don't see an empty select.
+values (`NA East`, `NA West`, and the 2022 names `US East`, `US West`,
+`EU West`, `South America`) to the current region so returning users
+don't see an empty select. `resolveServer` maps merged-away worlds to
+the world they joined.

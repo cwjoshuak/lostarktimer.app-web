@@ -1,6 +1,6 @@
 # 0008: Migrate legacy localStorage region values via shim, don't drop
 
-**Status:** Accepted
+**Status:** Accepted (region names updated by ADR 0021)
 **Date:** 2026-05-06
 
 ## Context

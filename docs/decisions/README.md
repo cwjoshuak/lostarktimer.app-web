@@ -27,6 +27,7 @@ than re-deriving it.
 18. [Force jsdom's `localStorage` onto `globalThis` in `vitest.setup.ts`](0018-vitest-jsdom-storage-shadow.md) — Node 22+ builtin shadows jsdom's
 19. [Weekly data PRs auto-merge after CI](0019-data-prs-auto-merge.md) — one rolling branch, validated data, merged on green
 20. [Merchant schedules and stock come from the game client](0020-merchant-data-from-game-client.md) — generated `merchants.json`, 5h30m windows, still off `/alarms`
+21. [Regions after the 2025 NA merge and 2026 server merges](0021-regions-after-2025-26-merges.md) — one North America region on US Eastern time; shim migrates old regions and servers
 
 ## Status conventions
 

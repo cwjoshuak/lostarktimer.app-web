@@ -53,7 +53,7 @@ data/
   events.json              event id → [name, icon, ilevel] metadata
   msgs.json                event-type label/icon
   days/                    GENERATED, per-day chunks of data.json (gitignored)
-  regions.json             region → server[] (current 2024 topology)
+  regions.json             region → server[] (after the 2025 region merge + 2026 server merges, ADR 0021)
   merchants.json            GENERATED from the game client (see ADR 0020); don't hand-edit
   merchantLocationImages.json  zone name → imgur spawn screenshots (hand-kept)
 scripts/
