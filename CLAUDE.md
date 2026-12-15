@@ -6,7 +6,7 @@ a WIP banner pending crowdsourced rebuild).
 
 ## Stack
 
-- **Next.js 16.2.5** (Pages Router, Turbopack) / **React 19** / **TS 5**
+- **Next.js 16** (Pages Router, Turbopack) / **React 19** / **TS 5**
 - **Tailwind 4** (CSS-first config in `styles/globals.css`) — no Tailwind config file
 - **shadcn/ui** (Radix primitives + cva) — components in `components/ui/`
 - **Luxon 3** for time/timezone math (uses IANA names, not UTC offsets)
@@ -160,8 +160,8 @@ the schedule reference cards.
 
 ## Related repos
 
-- `~/Projects/WanderLost` — clone of `Xeio/WanderLost` (powers
-  `lostmerchants.com`). Reference for the 2024 server-merge topology
+- `Xeio/WanderLost` on GitHub (powers `lostmerchants.com`; not cloned
+  on this Mac). Reference for the 2024 server-merge topology
   in `data/regions.json` and the eventual merchants rebuild.
 
 ## See also
